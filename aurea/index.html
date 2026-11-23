@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AUREA | Numerology, BaZi, and the hour to sign</title>
+  <meta name="description" content="AUREA is the Trendsetter desk for Life Path, Chinese Four Pillars, planetary hours, and name scores. $19.98 a month or $99.98 a year." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://www.thetrendsetteragency.com/aurea" />
+  <meta property="og:title" content="AUREA | Numerology, BaZi, and the hour to sign" />
+  <meta property="og:description" content="Life Path, Four Pillars, planetary hours, and name scores. $19.98 a month or $99.98 a year." />
+  <meta property="og:url" content="https://www.thetrendsetteragency.com/aurea" />
+  <meta property="og:image" content="https://www.thetrendsetteragency.com/assets/healthlogic-front.jpg" />
+  <meta name="theme-color" content="#020714" />
+  <link rel="stylesheet" href="/assets/trendsetter-homepage-image-match.css" />
+  <style>
+    .aurea-wrap { max-width: 880px; margin: 28px auto 64px; padding: 0 16px; }
+    .aurea-kicker { color: #d4af37; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .aurea-wrap h1 { margin: 10px 0 0; font-size: clamp(40px, 6vw, 64px); line-height: .95; color: #fff; }
+    .aurea-wrap p { color: #d6e9f4; font-size: 17px; line-height: 1.45; }
+    .aurea-prices { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+    .aurea-prices button {
+      min-width: 180px; height: 48px; border-radius: 999px; border: 1px solid #d4af37;
+      background: #d4af37; color: #0b0b0d; font-weight: 800; cursor: pointer;
+    }
+    .aurea-prices form:first-child button { background: transparent; color: #fff; }
+    .aurea-grid { display: grid; gap: 12px; }
+    @media (min-width: 760px) { .aurea-grid { grid-template-columns: 1fr 1fr; } }
+    .aurea-card { border: 1px solid rgba(125,211,252,.35); border-radius: 16px; padding: 16px 18px; background: rgba(5,15,39,.72); }
+    .aurea-card h2 { margin: 0; color: #fff; font-size: 18px; }
+    .aurea-card p { margin: 8px 0 0; font-size: 15px; }
+    .aurea-note { font-size: 14px !important; color: #9fb4c4 !important; }
+  </style>
+</head>
+<body class="tts-image-home">
+  <main class="tts-shell">
+    <nav class="tts-nav">
+      <a class="tts-brand" href="/" aria-label="The Trendsetter Agency home">
+        <span class="tts-brand-mark">T</span>
+        <span class="tts-brand-copy">
+          <strong>The Trendsetter Agency</strong>
+          <em>Technology company • software, AI, and apps</em>
+        </span>
+      </a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <article class="aurea-wrap">
+      <p class="aurea-kicker">Live product</p>
+      <h1>Numerology, BaZi, and the hour to sign.</h1>
+      <p>AUREA is the desk for Life Path, Chinese Four Pillars, planetary hours, and name scores. It is a GG33 numerology alternative for people who want the math, the material, and the hour, not a $149 static reading.</p>
+      <div class="aurea-prices">
+        <form method="post" action="/api/aurea?plan=month">
+          <button type="submit">Monthly · $19.98</button>
+        </form>
+        <form method="post" action="/api/aurea?plan=year">
+          <button type="submit">Yearly · $99.98</button>
+        </form>
+      </div>
+      <p class="aurea-note" id="paid">One license. Inner Circle, timing, the five-year roadmap, the name lab, and the Life Coach are included. The desk runs on your computer. These buttons open Stripe on this website.</p>
+      <div class="aurea-grid">
+        <section class="aurea-card">
+          <h2>What it calculates</h2>
+          <p>Life Path, expression, and personal year. Four Pillars and the day master. Kua compass directions from the Chinese solar year. Today's planetary hour and a name score before you launch.</p>
+        </section>
+        <section class="aurea-card">
+          <h2>What it will not do</h2>
+          <p>No crystals, tarot, or stock picks. No medical or legal advice. Materials stay practical: gold, silver, brass, wood, and linen, plus a clock hour and a compass direction.</p>
+        </section>
+      </div>
+    </article>
+    <footer class="footer">
+      <p>2026 The Trendsetter Agency LLC <a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a> <a href="/">Home</a></p>
+    </footer>
+  </main>
+  <script>
+    if (new URLSearchParams(location.search).get("paid") === "1") {
+      document.getElementById("paid").textContent = "Payment received. AUREA is unlocked for this subscription. Open the desk on your computer.";
+    }
+  </script>
+</body>
+</html>
