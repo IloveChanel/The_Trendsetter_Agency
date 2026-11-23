@@ -3,78 +3,260 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>AUREA | Numerology, BaZi, and the hour to sign</title>
-  <meta name="description" content="AUREA is the Trendsetter desk for Life Path, Chinese Four Pillars, planetary hours, and name scores. $19.98 a month or $99.98 a year." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <title>AUREA Numerology Calculator | Life Path, BaZi, Planetary Hours</title>
+  <meta name="description" content="AUREA is a desktop numerology and BaZi desk: Life Path, Four Pillars, Kua compass, planetary hours, name scores, and a five-year roadmap. $19.98 a month or $99.98 a year." />
+  <meta name="keywords" content="numerology calculator, life path number calculator, pythagorean numerology, chaldean numerology, business name numerology, baby name numerology, chinese bazi calculator, four pillars calculator, day master, kua number, eight mansions, feng shui directions, planetary hours calculator, void of course moon, chinese zodiac compatibility, personal year numerology, five elements, lucky number calculator, GG33 numerology alternative" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="The Trendsetter Agency LLC" />
+  <meta name="theme-color" content="#0B0B0D" />
   <link rel="canonical" href="https://www.thetrendsetteragency.com/aurea" />
-  <meta property="og:title" content="AUREA | Numerology, BaZi, and the hour to sign" />
-  <meta property="og:description" content="Life Path, Four Pillars, planetary hours, and name scores. $19.98 a month or $99.98 a year." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AUREA" />
+  <meta property="og:title" content="AUREA Numerology Calculator | Life Path, BaZi, Planetary Hours" />
+  <meta property="og:description" content="Life Path, Chinese Four Pillars, planetary hours, name scores, Inner Circle, and a five-year roadmap on one dark desk. $19.98 a month." />
   <meta property="og:url" content="https://www.thetrendsetteragency.com/aurea" />
   <meta property="og:image" content="https://www.thetrendsetteragency.com/assets/healthlogic-front.jpg" />
-  <meta name="theme-color" content="#020714" />
-  <link rel="stylesheet" href="/assets/trendsetter-homepage-image-match.css" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AUREA Numerology Calculator | Life Path, BaZi, Planetary Hours" />
+  <meta name="twitter:description" content="The math, the material, and the hour. Not a $149 static reading." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" />
   <style>
-    .aurea-wrap { max-width: 880px; margin: 28px auto 64px; padding: 0 16px; }
-    .aurea-kicker { color: #d4af37; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
-    .aurea-wrap h1 { margin: 10px 0 0; font-size: clamp(40px, 6vw, 64px); line-height: .95; color: #fff; }
-    .aurea-wrap p { color: #d6e9f4; font-size: 17px; line-height: 1.45; }
-    .aurea-prices { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
-    .aurea-prices button {
-      min-width: 180px; height: 48px; border-radius: 999px; border: 1px solid #d4af37;
-      background: #d4af37; color: #0b0b0d; font-weight: 800; cursor: pointer;
+    :root { --gold:#D4AF37; --ivory:#f4f1ea; --muted:#b7b1a6; --faint:#8c867c; --line:#2a2824; --char:#141418; }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    body { margin:0; background:#0B0B0D; color:var(--ivory); font-family:Outfit, "Segoe UI", sans-serif; }
+    body::before, body::after { content:""; position:fixed; pointer-events:none; }
+    body::before { z-index:-2; inset:0; background: radial-gradient(ellipse 42% 32% at 12% 0%, rgba(212,175,55,.14), transparent 62%), radial-gradient(ellipse 36% 28% at 100% 100%, rgba(212,175,55,.08), transparent 58%), radial-gradient(circle at 50% 30%, #17171c 0%, #0B0B0D 68%); }
+    body::after { z-index:-1; top:50%; left:58%; width:90vmax; height:90vmax; margin:-45vmax 0 0 -45vmax; border-radius:50%; background:repeating-conic-gradient(from 0deg, rgba(212,175,55,.045) 0deg 1deg, transparent 1deg 15deg); mask-image:radial-gradient(circle, transparent 0 54%, #000 62% 66%, transparent 74%); animation:turn 180s linear infinite; }
+    @keyframes turn { to { transform:rotate(360deg); } }
+    a { color:var(--gold); }
+    .desk { display:grid; grid-template-columns:15.5rem minmax(0,1fr); min-height:100vh; }
+    aside { position:sticky; top:0; height:100vh; padding:24px 16px; border-right:1px solid var(--line); display:flex; flex-direction:column; }
+    .brand { display:flex; gap:12px; align-items:center; padding:0 8px; }
+    .mark { width:36px; height:36px; border:1px solid var(--gold); border-radius:50%; display:grid; place-items:center; color:var(--gold); font-family:"Cormorant Garamond", serif; }
+    .brand strong { font-family:"Cormorant Garamond", serif; font-size:28px; font-weight:500; letter-spacing:.04em; }
+    .brand em { display:block; margin-top:2px; font-style:normal; font-size:11px; letter-spacing:.18em; color:var(--muted); }
+    nav.side { margin-top:28px; display:flex; flex-direction:column; gap:4px; }
+    nav.side a { text-decoration:none; color:var(--ivory); border-radius:8px; padding:10px 12px; font-size:14px; }
+    nav.side a.on, nav.side a:hover { background:#1c1c21; color:var(--gold); }
+    aside p.note { margin-top:auto; padding:0 12px; color:var(--faint); font-size:12px; line-height:1.45; }
+    header.top { position:sticky; top:0; z-index:5; background:rgba(11,11,13,.92); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+    .toprow { display:flex; align-items:center; gap:12px; padding:12px 28px; }
+    .prices { margin-left:auto; display:flex; gap:8px; }
+    .prices button { height:36px; padding:0 14px; border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--ivory); font-weight:600; cursor:pointer; }
+    .prices form:last-child button { background:var(--gold); color:#0B0B0D; border-color:var(--gold); }
+    .banner { text-align:center; font-size:12px; color:var(--muted); padding:8px 16px; background:var(--char); border-bottom:1px solid var(--line); }
+    main { padding:36px 32px 80px; max-width:1080px; }
+    .kicker { color:var(--gold); font-size:12px; letter-spacing:.18em; text-transform:uppercase; }
+    h1, h2, h3 { font-family:"Cormorant Garamond", serif; font-weight:500; }
+    h1 { font-size:clamp(44px, 6vw, 72px); line-height:.95; margin:12px 0 0; }
+    h2 { font-size:40px; margin:0; }
+    h3 { font-size:28px; margin:0; }
+    .lead { max-width:40rem; color:var(--muted); font-size:16px; line-height:1.55; }
+    .hero { display:grid; gap:22px; align-items:start; }
+    @media (min-width:980px) { .hero { grid-template-columns:minmax(0,1fr) 320px; } }
+    .card { background:var(--char); border:1px solid var(--line); border-radius:16px; padding:20px; }
+    .card.gold { border-color:rgba(212,175,55,.55); }
+    .wear { font-family:"Cormorant Garamond", serif; font-size:40px; color:var(--gold); margin:8px 0; }
+    .grid { display:grid; gap:14px; margin-top:18px; }
+    @media (min-width:800px) { .grid.two { grid-template-columns:1fr 1fr; } .grid.three { grid-template-columns:1fr 1fr 1fr; } }
+    section.block { margin-top:56px; }
+    ul.plain { margin:12px 0 0; padding:0; list-style:none; }
+    ul.plain li { margin:10px 0; color:var(--muted); font-size:15px; line-height:1.5; }
+    ul.plain li strong { color:var(--ivory); font-weight:500; }
+    .faq h3 { font-size:24px; }
+    footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--faint); font-size:12px; line-height:1.5; }
+    @media (max-width:900px) {
+      .desk { grid-template-columns:1fr; }
+      aside { position:static; height:auto; border-right:0; border-bottom:1px solid var(--line); }
+      nav.side { flex-direction:row; overflow:auto; }
+      aside p.note { display:none; }
+      main { padding:24px 16px 64px; }
     }
-    .aurea-prices form:first-child button { background: transparent; color: #fff; }
-    .aurea-grid { display: grid; gap: 12px; }
-    @media (min-width: 760px) { .aurea-grid { grid-template-columns: 1fr 1fr; } }
-    .aurea-card { border: 1px solid rgba(125,211,252,.35); border-radius: 16px; padding: 16px 18px; background: rgba(5,15,39,.72); }
-    .aurea-card h2 { margin: 0; color: #fff; font-size: 18px; }
-    .aurea-card p { margin: 8px 0 0; font-size: 15px; }
-    .aurea-note { font-size: 14px !important; color: #9fb4c4 !important; }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AUREA",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.thetrendsetteragency.com/aurea",
+        "description": "Desktop numerology and BaZi desk for Life Path, Four Pillars, Kua directions, planetary hours, name scores, Inner Circle, and a five-year roadmap.",
+        "publisher": { "@type": "Organization", "name": "The Trendsetter Agency LLC", "url": "https://www.thetrendsetteragency.com/" },
+        "offers": [
+          { "@type": "Offer", "name": "Monthly", "price": "19.98", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Yearly", "price": "99.98", "priceCurrency": "USD" }
+        ],
+        "featureList": [
+          "Life Path, expression, and personal year",
+          "Chinese Four Pillars and day master",
+          "Kua number from the Li Chun solar year",
+          "Eight Mansions compass directions",
+          "Planetary hours from the current city",
+          "Void-of-course Moon warning",
+          "Chaldean business name scores",
+          "Pythagorean baby and personal name scores",
+          "Inner Circle of ten charts",
+          "Five-year tactical roadmap",
+          "City and relocation alignment",
+          "Life Coach with the chart in the prompt",
+          "chart.json export"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "The Trendsetter Agency", "item": "https://www.thetrendsetteragency.com/" },
+          { "@type": "ListItem", "position": 2, "name": "AUREA", "item": "https://www.thetrendsetteragency.com/aurea" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type":"Question","name":"What is a Life Path number calculator?","acceptedAnswer":{"@type":"Answer","text":"AUREA reduces the birth date with Pythagorean numerology to a Life Path from 1 to 9, or a master number. That number sets the personal cycle. It does not replace the Chinese day master."}},
+          {"@type":"Question","name":"How does AUREA calculate BaZi Four Pillars?","acceptedAnswer":{"@type":"Answer","text":"The year pillar uses the Li Chun solar boundary, not January 1. Month, day, and hour pillars come from the birth date, the exact time, and the birth city's time zone. If the time is unknown, the hour pillar, Moon, and Rising stay hidden."}},
+          {"@type":"Question","name":"How is the Kua number calculated?","acceptedAnswer":{"@type":"Answer","text":"The Kua number uses the Chinese solar birth year, then a male or female formula, then a digit reduction. A result of 5 becomes 2 or 8. The number maps to East or West group and four favorable compass directions."}},
+          {"@type":"Question","name":"What are planetary hours?","acceptedAnswer":{"@type":"Answer","text":"Daylight and night are each split into twelve hours from sunrise and sunset where you are now. AUREA names the planet ruling the current hour so a signing, call, or launch can sit in a useful window."}},
+          {"@type":"Question","name":"What is a void-of-course Moon warning?","acceptedAnswer":{"@type":"Answer","text":"It is the stretch after the Moon's last major aspect and before it changes sign. AUREA flags that stretch and tells you to wait on a signature or a launch."}},
+          {"@type":"Question","name":"Chaldean or Pythagorean for a business name?","acceptedAnswer":{"@type":"Answer","text":"Chaldean is primary for a business name. Pythagorean is primary for a personal name or a baby name. Both are compared with the owner's or the parents' Life Path and Five Element balance."}},
+          {"@type":"Question","name":"What is the Inner Circle?","acceptedAnswer":{"@type":"Answer","text":"Inner Circle holds up to ten other people: a partner, co-founder, child, friend, or advisor. AUREA shows Five Element fit, Life Path compatibility, and whether the Chinese year animals are allies or a clash."}},
+          {"@type":"Question","name":"Is AUREA a GG33 numerology reading?","acceptedAnswer":{"@type":"Answer","text":"No. AUREA is software you run yourself. It shows the math, the material, and the hour for $19.98 a month or $99.98 a year, instead of a one-time $149 reading."}}
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="tts-image-home">
-  <main class="tts-shell">
-    <nav class="tts-nav">
-      <a class="tts-brand" href="/" aria-label="The Trendsetter Agency home">
-        <span class="tts-brand-mark">T</span>
-        <span class="tts-brand-copy">
-          <strong>The Trendsetter Agency</strong>
-          <em>Technology company • software, AI, and apps</em>
-        </span>
-      </a>
-      <a href="/contact">Contact</a>
-    </nav>
-    <article class="aurea-wrap">
-      <p class="aurea-kicker">Live product</p>
-      <h1>Numerology, BaZi, and the hour to sign.</h1>
-      <p>AUREA is the desk for Life Path, Chinese Four Pillars, planetary hours, and name scores. It is a GG33 numerology alternative for people who want the math, the material, and the hour, not a $149 static reading.</p>
-      <div class="aurea-prices">
-        <form method="post" action="/api/aurea?plan=month">
-          <button type="submit">Monthly · $19.98</button>
-        </form>
-        <form method="post" action="/api/aurea?plan=year">
-          <button type="submit">Yearly · $99.98</button>
-        </form>
+<body>
+  <div class="desk">
+    <aside>
+      <div class="brand">
+        <span class="mark">A</span>
+        <div><strong>AUREA</strong><em>PRIVATE DESK</em></div>
       </div>
-      <p class="aurea-note" id="paid">One license. Inner Circle, timing, the five-year roadmap, the name lab, and the Life Coach are included. The desk runs on your computer. These buttons open Stripe on this website.</p>
-      <div class="aurea-grid">
-        <section class="aurea-card">
-          <h2>What it calculates</h2>
-          <p>Life Path, expression, and personal year. Four Pillars and the day master. Kua compass directions from the Chinese solar year. Today's planetary hour and a name score before you launch.</p>
+      <nav class="side" aria-label="Desk">
+        <a class="on" href="#today">Dashboard</a>
+        <a href="#timing">Daily Timing</a>
+        <a href="#circle">Inner Circle</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#lab">Name & Launch Lab</a>
+        <a href="#coach">Life Coach</a>
+        <a href="#settings">Settings</a>
+      </nav>
+      <p class="note">The chart is calculated on your computer. This page is the public front door.</p>
+    </aside>
+    <div>
+      <header class="top">
+        <div class="toprow">
+          <p class="kicker" style="margin:0">Grounded life strategy</p>
+          <div class="prices">
+            <form method="post" action="/api/aurea?plan=month"><button type="submit">Monthly · $19.98</button></form>
+            <form method="post" action="/api/aurea?plan=year"><button type="submit">Yearly · $99.98</button></form>
+          </div>
+        </div>
+        <p class="banner" id="paid">One license. The desk runs on your computer. These buttons open Stripe.</p>
+      </header>
+      <main>
+        <section class="hero" id="today">
+          <div>
+            <p class="kicker">Sample reading</p>
+            <h1>Numerology, BaZi, and the hour to sign.</h1>
+            <p class="lead">AUREA is the desk for Life Path, Chinese Four Pillars, planetary hours, and name scores. It is a GG33 numerology alternative for people who want the math, the material, and the hour, not a $149 static reading.</p>
+          </div>
+          <article class="card gold">
+            <p class="kicker">Elena Voss · New York</p>
+            <p class="wear">Wear gold or brass</p>
+            <p class="lead">A fixed sample, not your chart. Your numbers appear after the birth record is locked on the desk. Coverage is stated under every recommendation.</p>
+          </article>
         </section>
-        <section class="aurea-card">
-          <h2>What it will not do</h2>
-          <p>No crystals, tarot, or stock picks. No medical or legal advice. Materials stay practical: gold, silver, brass, wood, and linen, plus a clock hour and a compass direction.</p>
+
+        <section class="block" id="timing">
+          <p class="kicker">Daily Timing</p>
+          <h2>The hour, not a vague lucky day.</h2>
+          <div class="grid two">
+            <article class="card"><h3>Planetary hours</h3><p class="lead">Sunrise and sunset are taken from the city you are in now. Day and night each split into twelve hours. The desk names the planet of the current hour.</p></article>
+            <article class="card"><h3>Chinese two-hour blocks</h3><p class="lead">The day is also read in the traditional two-hour branches, so a meeting can sit in a block that supports the day master instead of draining it.</p></article>
+            <article class="card"><h3>Void-of-course Moon</h3><p class="lead">When the Moon has made its last major aspect and has not changed sign, the desk warns you to wait before you sign, launch, or send the offer.</p></article>
+            <article class="card"><h3>Power direction</h3><p class="lead">The Kua compass shows the favorable bearing for the chart: success, health, alliance, or stability. You face the direction. The house does not have to be rebuilt.</p></article>
+          </div>
         </section>
-      </div>
-    </article>
-    <footer class="footer">
-      <p>2026 The Trendsetter Agency LLC <a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a> <a href="/">Home</a></p>
-    </footer>
-  </main>
+
+        <section class="block" id="circle">
+          <p class="kicker">Inner Circle</p>
+          <h2>Ten people beside the locked chart.</h2>
+          <p class="lead">Add a partner, co-founder, child, friend, or advisor. The desk compares Five Element balance, Life Path numbers, and the Chinese year animals. An ally year and a clash animal are named, not guessed.</p>
+        </section>
+
+        <section class="block" id="roadmap">
+          <p class="kicker">Five-year roadmap</p>
+          <h2>Personal year, read with the animal year.</h2>
+          <p class="lead">Each of the next five years carries a personal year from 1 to 9 and the Chinese zodiac of that year. The note is practical: expand, consolidate, lead, or wait. A clash year is marked before you sign a long lease.</p>
+        </section>
+
+        <section class="block" id="lab">
+          <p class="kicker">Name and launch lab</p>
+          <h2>Score the name, the city, and the launch date.</h2>
+          <ul class="plain">
+            <li><strong>Business names</strong> use Chaldean as the primary score.</li>
+            <li><strong>Personal names and baby names</strong> use Pythagorean as the primary score, then the parents' charts.</li>
+            <li><strong>Five Element phonetics</strong> map the sound of the name onto Wood, Fire, Earth, Metal, or Water.</li>
+            <li><strong>City alignment</strong> scores a target city against the Life Path and the Kua direction for work, money, or quiet.</li>
+            <li><strong>Launch scanner</strong> checks a proposed date against the day's element, the clash, and the void-of-course Moon.</li>
+          </ul>
+        </section>
+
+        <section class="block" id="coach">
+          <p class="kicker">AUREA Life Coach</p>
+          <h2>Ask the chart. Get a move, not a myth.</h2>
+          <p class="lead">You bring a free key from Gemini, Groq, OpenRouter, or Mistral. The desk sends your calculated chart with the question. Every answer has three parts: the data signal, the tactical move, and what to avoid. Materials, colors, hours, and directions only. No medical, legal, financial, or gambling advice. Twenty questions a day.</p>
+        </section>
+
+        <section class="block" id="math">
+          <p class="kicker">What the desk calculates</p>
+          <h2>Every system on one record.</h2>
+          <div class="grid three">
+            <article class="card"><h3>Numerology</h3><p class="lead">Life Path, expression, soul urge, personality, and the personal year, month, and day. Lucky numbers for today. Pythagorean and Chaldean both stay on the name.</p></article>
+            <article class="card"><h3>BaZi</h3><p class="lead">Year, month, day, and hour pillars from the Li Chun year. The day master. A Five Element balance. Ally and clash animals against today.</p></article>
+            <article class="card"><h3>Kua</h3><p class="lead">Chinese solar year, male or female basis, East or West group, and the four favorable Eight Mansions directions.</p></article>
+            <article class="card"><h3>Western timing</h3><p class="lead">Sun, Moon, and Rising when the birth time is known. Planetary hours. Void-of-course Moon. Current location, not only the birth city.</p></article>
+            <article class="card"><h3>Today's card</h3><p class="lead">Power metal or material, lucky numbers, a Five Element bar, ally or clash with today's animal, and a coverage line.</p></article>
+            <article class="card"><h3>Your record</h3><p class="lead">One lifetime correction for a typo. Blank fields can be filled later. Export chart.json for the phone app. A 6 Hz theta tone can play while you work.</p></article>
+          </div>
+        </section>
+
+        <section class="block faq" id="faq">
+          <p class="kicker">Questions people search</p>
+          <h2>Numerology, BaZi, hours, and names.</h2>
+          <div class="grid two">
+            <article class="card"><h3>How does AUREA combine Pythagorean numerology and Chinese BaZi?</h3><p class="lead">The number sets the personal theme. The day master and the Tong Shu set the material, the color, and the clash. When they disagree, the day master wins the material and the number wins the theme.</p></article>
+            <article class="card"><h3>What if I do not know my birth time?</h3><p class="lead">The desk still reads the day master, the Life Path, and today's material. Moon, Rising, and the hour pillar stay hidden, and the coverage line says the chart is date-only.</p></article>
+            <article class="card"><h3>Which year does the Kua number use?</h3><p class="lead">The Chinese solar year, at Li Chun, the start of spring. A January or early February birthday does not use the civil year if spring has not started.</p></article>
+            <article class="card"><h3>Is this financial or medical advice?</h3><p class="lead">No. It is a planning desk for materials, colors, hours, and directions. It will not tell you to buy a stock, skip a doctor, or bet a game.</p></article>
+          </div>
+        </section>
+
+        <section class="block" id="settings">
+          <p class="kicker">Price</p>
+          <h2>Same desk. Two ways to pay.</h2>
+          <p class="lead">Monthly is $19.98. Yearly is $99.98. Both include Daily Timing, Inner Circle, the roadmap, the name lab, and the Life Coach. There is no free tier on the desktop.</p>
+          <div class="prices" style="margin:18px 0 0">
+            <form method="post" action="/api/aurea?plan=month"><button type="submit">Monthly · $19.98</button></form>
+            <form method="post" action="/api/aurea?plan=year"><button type="submit">Yearly · $99.98</button></form>
+          </div>
+        </section>
+
+        <footer>
+          <p>Entertainment and self-reflection. Not medical, legal, financial, or gambling advice. <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/">The Trendsetter Agency</a></p>
+        </footer>
+      </main>
+    </div>
+  </div>
   <script>
     if (new URLSearchParams(location.search).get("paid") === "1") {
-      document.getElementById("paid").textContent = "Payment received. AUREA is unlocked for this subscription. Open the desk on your computer.";
+      document.getElementById("paid").textContent = "Payment received. Open the AUREA desk on your computer.";
     }
   </script>
 </body>
