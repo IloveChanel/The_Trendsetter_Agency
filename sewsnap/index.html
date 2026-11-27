@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#15171c" />
+  <meta name="color-scheme" content="dark" />
   <title>SewSnap | Turn Photos Into Custom Printable Sewing Patterns</title>
   <meta name="description" content="Try SewSnap on your computer. Saving a pattern and printing it stay locked until you pay. $19.98 a month or $119.98 a year." />
   <meta name="keywords" content="sewing pattern generator from photo, custom sewing pattern maker app, turn clothes into sewing patterns, printable PDF sewing patterns, digital pattern drafting software" />
@@ -11,42 +13,127 @@
   <meta property="og:title" content="SewSnap | Turn Photos Into Custom Printable Sewing Patterns" />
   <meta property="og:description" content="Try it on your computer. Save and print stay locked until you pay. $19.98 a month or $119.98 a year." />
   <meta property="og:url" content="https://www.thetrendsetteragency.com/sewsnap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SewSnap","applicationCategory":"DesignApplication","operatingSystem":"Windows","offers":[{"@type":"Offer","price":"19.98","priceCurrency":"USD"},{"@type":"Offer","price":"119.98","priceCurrency":"USD"}],"description":"Desktop app that turns clothing photos into printable sewing patterns."}
   </script>
   <style>
-    body { margin: 0; background: #fff7f2; color: #1c1917; font-family: Outfit, ui-sans-serif, system-ui, sans-serif; }
-    a { color: inherit; }
+    :root {
+      --paper: #15171c;
+      --card: #1e2129;
+      --card-2: #262b35;
+      --ink: #f3ece0;
+      --ink-soft: #b5ad9d;
+      --line: rgba(243, 236, 224, .12);
+      --line-strong: rgba(243, 236, 224, .24);
+      --gold: #d8b36a;
+      --gold-deep: #b8914a;
+      --gold-ink: #3b2a0c;
+      --copper-ink: #eba48a;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 18px 40px -18px rgba(0, 0, 0, .6);
+      --shadow-lg: 0 30px 70px -28px rgba(0, 0, 0, .75);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; color: var(--ink); font-family: Nunito, ui-sans-serif, system-ui, sans-serif;
+      font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased;
+      background-color: var(--paper);
+      background-image: linear-gradient(180deg, rgba(14, 16, 20, .78) 0%, rgba(14, 16, 20, .9) 60%, rgba(14, 16, 20, .96) 100%), url("./img/bg-desktop.jpg");
+      background-size: cover; background-position: center top; background-attachment: fixed; background-repeat: no-repeat;
+    }
+    a { color: var(--gold); }
+    h1, h2, h3, .logo { font-family: Fraunces, Georgia, "Times New Roman", serif; color: var(--ink); letter-spacing: -.01em; }
+    h3 { font-size: 1.08rem; margin: 10px 0 6px; }
     header, main { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
-    header { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-    .logo { display: flex; align-items: center; gap: 8px; font-weight: 700; text-decoration: none; }
-    .mark { width: 28px; height: 28px; border-radius: 8px; background: #fb7185; color: white; display: grid; place-items: center; font-weight: 700; }
-    .hero { background: linear-gradient(135deg, #fb7185, #fb923c); color: white; border-radius: 28px; padding: 36px 32px 32px; overflow: visible; }
-    .hero p { max-width: 40rem; overflow-wrap: anywhere; }
-    .hero .agree, .hero .agree a { color: #fff; }
-    button.buy { border: 0; cursor: pointer; background: #facc15; color: #1c1917; font: 700 16px Outfit, ui-sans-serif, system-ui, sans-serif; border-radius: 999px; padding: 14px 18px; }
-    .card h2, .card p, .card li { background: transparent; color: #1c1917; }
-    .pill { display: inline-block; background: #facc15; color: #1c1917; font-weight: 700; font-size: 12px; letter-spacing: .06em; border-radius: 999px; padding: 8px 12px; }
-    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.05; margin: 16px 0; }
-    h2 { margin: 0 0 8px; }
-    .card { background: white; border-radius: 24px; padding: 24px; margin-top: 16px; box-shadow: 0 10px 30px rgba(28,25,23,.05); }
+    header {
+      display: flex; align-items: center; justify-content: space-between; height: 64px;
+      border-bottom: 1px solid var(--line); margin-bottom: 8px;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+    header > a:last-child { color: var(--ink-soft); text-decoration: none; font-weight: 700; font-size: .92rem; }
+    header > a:last-child:hover { color: var(--gold); }
+    .app-mark { width: 36px; height: 36px; border-radius: 10px; object-fit: cover; box-shadow: 0 0 0 1px rgba(216, 179, 106, .35), 0 6px 14px -6px rgba(0, 0, 0, .8); }
+    .hero {
+      position: relative; overflow: hidden; color: var(--ink);
+      background:
+        radial-gradient(90% 80% at 100% 0%, rgba(196, 96, 63, .28) 0%, rgba(196, 96, 63, 0) 60%),
+        linear-gradient(120deg, rgba(14, 16, 20, .92) 0%, rgba(14, 16, 20, .6) 60%, rgba(14, 16, 20, .8) 100%),
+        url("./img/bg-desktop.jpg") center / cover no-repeat;
+      border: 1px solid var(--line-strong); border-radius: 28px; padding: 44px 32px 40px; box-shadow: var(--shadow-lg); margin-top: 12px;
+    }
+    .hero::after {
+      content: ""; position: absolute; right: -70px; top: -70px; width: 220px; height: 220px;
+      border: 1.5px dashed rgba(216, 179, 106, .4); border-radius: 50%; pointer-events: none;
+    }
+    .hero > * { position: relative; z-index: 1; }
+    .hero p { max-width: 40rem; overflow-wrap: anywhere; color: #d9d1c1; font-weight: 600; }
+    .hero .agree, .hero .agree a { color: #e9e0cf; }
+    h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.08; margin: 18px 0 14px; max-width: 16ch; }
+    .card h2, .card p, .card li { background: transparent; color: var(--ink); }
+    .card p { color: #d9d1c1; font-weight: 600; }
+    .pill {
+      display: inline-block; background: rgba(216, 179, 106, .12); color: var(--gold);
+      border: 1px solid rgba(216, 179, 106, .45); font-weight: 800; font-size: 12px; letter-spacing: .12em;
+      border-radius: 999px; padding: 7px 14px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.32rem; }
+    .card {
+      background: linear-gradient(180deg, var(--card-2) 0%, var(--card) 40%);
+      border: 1px solid var(--line); border-radius: 24px; padding: 26px; margin-top: 18px; box-shadow: var(--shadow);
+    }
     .steps, .prices { display: grid; gap: 16px; }
-    .num { width: 36px; height: 36px; border-radius: 999px; background: #facc15; display: grid; place-items: center; font-weight: 700; }
-    .brands { display: flex; flex-wrap: wrap; gap: 8px; }
-    .brands span { border: 1px solid #fdba74; color: #c2410c; border-radius: 999px; padding: 8px 12px; }
-    .agree { display: flex; gap: 8px; align-items: flex-start; margin: 12px 0; font-size: 14px; }
+    .num {
+      width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center;
+      background: linear-gradient(180deg, #e3c383 0%, var(--gold) 100%); color: var(--gold-ink);
+      font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 1.05rem; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .18);
+    }
+    .brands { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .brands span {
+      border: 1px solid rgba(216, 179, 106, .3); color: var(--gold); background: var(--card-2);
+      border-radius: 999px; padding: 8px 14px; font-weight: 800; font-size: .88rem;
+    }
+    .agree { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0; font-size: 14px; color: #d9d1c1; font-weight: 600; }
     .agree a { text-decoration: underline; }
-    button.ghost { background: white; border: 1px solid #fdba74; }
-    .price { font-size: 28px; font-weight: 700; }
-    footer { color: #78716c; font-size: 13px; padding: 28px 0 48px; }
-    @media (min-width: 800px) { .steps, .prices { grid-template-columns: repeat(3, 1fr); } .prices { grid-template-columns: 1fr 1fr; } }
+    .agree input { accent-color: var(--gold); margin-top: 3px; }
+    button.buy {
+      border: 0; cursor: pointer; background: linear-gradient(180deg, #e3c383 0%, var(--gold) 100%); color: var(--gold-ink);
+      font: 800 16px Nunito, ui-sans-serif, system-ui, sans-serif; border-radius: 999px; padding: 14px 22px;
+      box-shadow: 0 12px 26px -12px rgba(216, 179, 106, .8), inset 0 1px 0 rgba(255, 255, 255, .35);
+      transition: transform .18s ease, background-color .18s;
+    }
+    button.buy:hover { transform: translateY(-1px); }
+    button.buy:focus-visible { outline: 3px solid rgba(216, 179, 106, .55); outline-offset: 2px; }
+    button.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); box-shadow: none; }
+    button.ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .price { font-family: Fraunces, Georgia, serif; font-size: 2.2rem; font-weight: 700; color: var(--gold) !important; margin: 4px 0 8px; }
+    .price span { font-family: Nunito, sans-serif; color: var(--ink-soft); }
+    #price .prices article {
+      background: var(--card-2); border: 1px solid var(--line-strong); border-radius: 18px; padding: 20px;
+    }
+    #entitlement input {
+      width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line-strong);
+      background: #15181e; color: var(--ink); font: inherit; font-weight: 700;
+    }
+    #entitlement label { display: block; font-weight: 800; margin: 12px 0 6px; }
+    footer { color: var(--ink-soft); font-size: 13px; padding: 28px 0 48px; text-align: center; }
+    footer a { color: var(--ink-soft); }
+    @media (min-width: 800px) {
+      .steps, .prices { grid-template-columns: repeat(3, 1fr); }
+      .prices { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      body { background-image: linear-gradient(180deg, rgba(14, 16, 20, .8) 0%, rgba(14, 16, 20, .94) 70%), url("./img/bg-mobile.jpg"); }
+      .hero { padding: 32px 22px 30px; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
   <script defer src="./checkout.js"></script>
 </head>
 <body>
   <header>
-    <a class="logo" href="/sewsnap"><span class="mark">S</span> SewSnap</a>
+    <a class="logo" href="/sewsnap"><img class="app-mark" src="./img/app-icon.jpg" alt="" width="36" height="36" /> SewSnap</a>
     <a href="/">The Trendsetter Agency</a>
   </header>
   <main>
@@ -55,7 +142,7 @@
       <p id="status">Checking your subscription…</p>
       <div id="entitlement" hidden>
         <label for="license">License</label>
-        <input id="license" readonly style="width:100%;padding:12px;border-radius:10px;border:1px solid #fdba74">
+        <input id="license" readonly>
         <p>Paste this into SewSnap. The app runs on your computer.</p>
         <button id="download" class="buy" type="button">Download SewSnap</button>
       </div>
