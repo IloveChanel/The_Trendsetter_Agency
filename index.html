@@ -76,6 +76,16 @@
         "offers": [
           { "@type": "Offer", "price": "19.98", "priceCurrency": "USD" }
         ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Field Desk",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.thetrendsetteragency.com/field-desk",
+        "publisher": { "@id": "https://www.thetrendsetteragency.com/#org" },
+        "description": "Booking, dispatch, technician mobile app, Good/Better/Best quotes, and built-in profit ledger for HVAC, plumbing, and electrical companies.",
+        "offers": { "@type": "Offer", "price": "99.00", "priceCurrency": "USD" }
       }
     ]
   }
@@ -105,6 +115,10 @@
     text-decoration:none;text-shadow:none;white-space:nowrap;
   }
   .live-pills a:hover{border-color:#fff;background:rgba(14,40,72,.9)}
+  .eco-field{--glow:rgba(45,212,191,.55);--chip:#5eead4}
+  .eco-actions{position:relative;display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  .eco-actions a{color:#bff6ff;font-weight:800;text-decoration:none}
+  .eco-actions a:hover{color:#fff}
   body.tts-image-home .tts-hero{
     grid-template-columns:minmax(420px,.9fr) minmax(420px,1.1fr);
     grid-template-areas:"live live" "copy art";
@@ -147,6 +161,7 @@
           <a href="/shipdesk/">ShipDesk</a>
           <a href="/sewsnap">SewSnap</a>
           <a href="/pos/">POS</a>
+          <a href="/field-desk/">Field Desk</a>
           <a href="/special.html">12+12 Special</a>
           <a href="/custom-ai-agents/">Agents</a>
         </nav>
@@ -168,6 +183,15 @@
       <h2 id="eco-title">The Live Production Ecosystem</h2>
       <p class="eco-sub">Explore the proprietary platforms, custom AI systems, and digital infrastructure driving our privately owned network.</p>
       <div class="eco-grid">
+        <article class="eco-card eco-field">
+          <span class="eco-tag">Live now • Field Operations</span>
+          <h3>Field Desk</h3>
+          <p>Booking, dispatch, technician mobile app, Good/Better/Best quotes, and built-in profit ledger for HVAC, plumbing, and electrical companies. Flat pricing from $99/mo—zero hidden add-ons.</p>
+          <span class="eco-actions">
+            <a href="/field-desk/">Explore Field Desk →</a>
+            <a href="https://fielddesk.thetrendsetteragency.com/s/northline">Launch Live Demo →</a>
+          </span>
+        </article>
         <a class="eco-card eco-ai" href="/aurea">
           <span class="eco-tag">Desktop</span>
           <h3>AUREA</h3>
