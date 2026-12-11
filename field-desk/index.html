@@ -73,6 +73,7 @@
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Field service management software",
         "operatingSystem": "Web, iOS, Android",
+        "installUrl": "https://field-desk-production-1b98ce81.up.railway.app/try",
         "url": "https://www.thetrendsetteragency.com/field-desk",
         "image": "https://www.thetrendsetteragency.com/assets/field-desk-og.jpg",
         "description": "Field service software for HVAC, plumbing, and electrical companies. QR booking, dispatch, a technician phone, Good/Better/Best quotes, and a built-in profit ledger. No QuickBooks and no feature paywalls.",
@@ -88,10 +89,10 @@
         ],
         "publisher": { "@id": "https://www.thetrendsetteragency.com/#org" },
         "offers": [
-          { "@type": "Offer", "name": "Solo", "price": "99.00", "priceCurrency": "USD", "url": "https://field-desk-sand.vercel.app/start?plan=solo", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Crew", "price": "299.99", "priceCurrency": "USD", "url": "https://field-desk-sand.vercel.app/start?plan=crew", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Pro", "price": "499.99", "priceCurrency": "USD", "url": "https://field-desk-sand.vercel.app/start?plan=pro", "availability": "https://schema.org/InStock" },
-          { "@type": "Offer", "name": "Fleet", "price": "749.00", "priceCurrency": "USD", "url": "https://field-desk-sand.vercel.app/start?plan=fleet", "availability": "https://schema.org/InStock" }
+          { "@type": "Offer", "name": "Solo", "price": "99.00", "priceCurrency": "USD", "url": "https://field-desk-production-1b98ce81.up.railway.app/start?plan=solo", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Crew", "price": "299.99", "priceCurrency": "USD", "url": "https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Pro", "price": "499.99", "priceCurrency": "USD", "url": "https://field-desk-production-1b98ce81.up.railway.app/start?plan=pro", "availability": "https://schema.org/InStock" },
+          { "@type": "Offer", "name": "Fleet", "price": "749.00", "priceCurrency": "USD", "url": "https://field-desk-production-1b98ce81.up.railway.app/start?plan=fleet", "availability": "https://schema.org/InStock" }
         ]
       },
       {
@@ -121,6 +122,16 @@
             "@type": "Question",
             "name": "How much does Field Desk cost?",
             "acceptedAnswer": { "@type": "Answer", "text": "Solo is $99 a month for 1 technician. Crew is $299.99 for up to 5. Pro is $499.99 for up to 10. Fleet is $749 for up to 20. Extra technicians after 20 are $19.99 each. Office and dispatcher logins are free on every plan." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I try Field Desk before I buy?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open the Northline Mechanical example. The office password is fielddesk. Customer booking, the technician phone, and the office are already filled in. Reset the example any time." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I put Field Desk on my phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "On iPhone, open the technician link in Safari, tap Share, then Add to Home Screen. On Android, open it in Chrome, tap the menu, then Install app or Add to Home screen. It opens full screen like an app. There is no App Store download." }
           }
         ]
       }
@@ -196,8 +207,13 @@
     .faq details{border-bottom:1px solid rgba(148,163,184,.25);padding:12px 0}
     .faq summary{cursor:pointer;font-weight:750;font-size:18px}
     .faq p{color:#d5e7f2}
+    .examples{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+    .examples a{display:block;border:1px solid rgba(45,212,191,.45);border-radius:16px;padding:14px;background:#07111f;color:#f8fbff}
+    .examples a span{display:block;color:#99f6e4;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+    .examples a strong{display:block;margin-top:4px;font-size:18px}
+    .examples a em{display:block;margin-top:4px;color:#d5e7f2;font-style:normal;font-size:14px}
     @media(max-width:900px){
-      .hero,.split,.prices,.only-grid{grid-template-columns:1fr}
+      .hero,.split,.prices,.only-grid,.examples{grid-template-columns:1fr}
       .days{grid-template-columns:1fr 1fr}
     }
   </style>
@@ -215,8 +231,8 @@
         <p class="lede">QR booking, the office board, the technician’s phone, and the profit ledger. One monthly price. Every feature is on from day one.</p>
         <p class="badge">They don't include the eight tools below. Field Desk does, on the $99 plan.</p>
         <div class="actions">
-          <a class="btn primary" href="https://field-desk-sand.vercel.app/s/northline">Try live demo</a>
-          <a class="btn ghost" href="https://field-desk-sand.vercel.app/start">Start your shop</a>
+          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/try">Try live demo</a>
+          <a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start">Start your shop</a>
         </div>
         <p class="badge">Installable desktop and phone app. No app store needed.</p>
       </div>
@@ -348,6 +364,25 @@
       </div>
     </section>
 
+    <section aria-labelledby="click-title">
+      <h2 id="click-title">Click the real screens</h2>
+      <p class="sub">These open the finished Northline Mechanical example. The office password is <strong>fielddesk</strong>. Nothing here is a picture. Each one is the software.</p>
+      <div class="examples">
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/try"><span>Start here</span><strong>All three doors</strong><em>Customer, technician, and office on one page.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example"><span>Customer</span><strong>Book a visit</strong><em>Zip 48083. The shop’s service list. A $20 neighbor-route discount.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/tech#today"><span>Technician</span><strong>Today’s route</strong><em>Alex Moretti’s current stop and the next house.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/tech#invoice"><span>Technician</span><strong>The invoice</strong><em>Line items, labor, parts, and collect payment.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/tech#scan"><span>Technician</span><strong>Scan a part</strong><em>Camera barcode. It leaves the truck stock and hits the bill.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/tech#schedule"><span>Technician</span><strong>Calendar</strong><em>The days the office lets the technician see.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/tech#time"><span>Technician</span><strong>Time off</strong><em>Lunch, sick, vacation. The office sets the rules.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/dashboard"><span>Office</span><strong>Dashboard</strong><em>Password fielddesk. Jobs, customers, and the inspector.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/desk"><span>Office</span><strong>Dispatch desk</strong><em>Move a job from pending to en route to done.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/board"><span>Office</span><strong>Day board</strong><em>The time strip, the drive gap, and who is covered.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/billing"><span>Office</span><strong>Billing and profit</strong><em>The receipt, the parts cost, and net profit.</em></a>
+        <a href="https://field-desk-production-1b98ce81.up.railway.app/s/example/setup"><span>Office</span><strong>Setup</strong><em>Labor rate, pricebook, texts, seats, and the booking QR.</em></a>
+      </div>
+    </section>
+
     <section aria-labelledby="why-title">
       <h2 id="why-title">One flat fee. Zero hidden add-ons. Everything unlocked on day 1.</h2>
       <p class="sub">Other apps hook you with a low starting price, then lock basic features behind expensive upgrades. With Field Desk, every feature is included in one predictable monthly price.</p>
@@ -381,8 +416,8 @@
         </table>
       </div>
       <div class="cta-row">
-        <a class="btn primary" href="https://field-desk-sand.vercel.app/s/northline">See it live in 30 seconds → Launch Northline demo</a>
-        <a class="btn ghost" href="https://field-desk-sand.vercel.app/start?plan=crew">Start your company today → $0 setup fee</a>
+        <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/try">See it live in 30 seconds → Launch Northline demo</a>
+        <a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew">Start your company today → $0 setup fee</a>
       </div>
     </section>
 
@@ -394,26 +429,26 @@
           <h3>Solo</h3>
           <b>$99.00/mo</b>
           <p>1 tech. $199.99 setup, or $0 with a 12-month commitment.</p>
-          <a class="btn primary" href="https://field-desk-sand.vercel.app/start?plan=solo">Start Solo</a>
+          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=solo">Start Solo</a>
         </article>
         <article class="price pop">
           <span class="pop-tag">Most popular</span>
           <h3>Crew</h3>
           <b>$299.99/mo</b>
           <p>Up to 5 techs. $0 setup. No contract.</p>
-          <a class="btn primary" href="https://field-desk-sand.vercel.app/start?plan=crew">Start Crew</a>
+          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew">Start Crew</a>
         </article>
         <article class="price">
           <h3>Pro</h3>
           <b>$499.99/mo</b>
           <p>Up to 10 techs. $0 setup. No contract.</p>
-          <a class="btn primary" href="https://field-desk-sand.vercel.app/start?plan=pro">Start Pro</a>
+          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=pro">Start Pro</a>
         </article>
         <article class="price">
           <h3>Fleet</h3>
           <b>$749.00/mo</b>
           <p>Up to 20 techs. $0 setup. No contract. +$19.99 each extra tech.</p>
-          <a class="btn primary" href="https://field-desk-sand.vercel.app/start?plan=fleet">Start Fleet</a>
+          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=fleet">Start Fleet</a>
         </article>
       </div>
     </section>
@@ -438,6 +473,10 @@
       <details>
         <summary>How much does Field Desk cost?</summary>
         <p>Solo is $99 a month for 1 technician. Crew is $299.99 for up to 5. Pro is $499.99 for up to 10. Fleet is $749 for up to 20. Extra technicians after 20 are $19.99 each. Office and dispatcher logins are free on every plan.</p>
+      </details>
+      <details>
+        <summary>How do I try it, and how do I put it on my phone?</summary>
+        <p>Send this link: field-desk-production-1b98ce81.up.railway.app/try. The office password is fielddesk. On an iPhone, open the technician link in Safari, tap Share, then Add to Home Screen. On Android, open it in Chrome, tap the menu, then Install app. It stays on the home screen and opens full screen. There is no app store.</p>
       </details>
     </section>
     <footer>
