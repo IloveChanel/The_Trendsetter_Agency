@@ -131,7 +131,7 @@
           {
             "@type": "Question",
             "name": "How much does Field Desk cost?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Solo is $99 a month for 1 technician. Crew is $299.99 for up to 5. Pro is $499.99 for up to 10. Fleet is $749 for up to 20. Extra technicians after 20 are $19.99 each. Office and dispatcher logins are free on every plan." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Monthly is Solo $99, Crew $299.99, Pro $499.99, or Fleet $749. Quarterly is 15 percent off. Yearly is 25 percent off: Solo $891, Crew $2,699, Pro $4,499, Fleet $6,740. Solo does not get a free extra month. A referral month applies only to a new Crew, Pro, or Fleet yearly plan, one use, and it is emailed to the new company. Extra technicians after 20 are $19.99 each. Office logins are free." }
           },
           {
             "@type": "Question",
@@ -475,34 +475,37 @@
     </section>
 
     <section aria-labelledby="price-title">
-      <h2 id="price-title">Flat pricing. Buy and open the shop.</h2>
-      <p class="sub">Office logins are free on every plan. Extra technicians after 20 are $19.99 a month each.</p>
+      <h2 id="price-title">Monthly, quarterly, or yearly. Same features.</h2>
+      <p class="sub">Quarterly is 15% off. Yearly is 25% off. Solo does not get a thirteenth month. The $199.99 Solo setup fee is waived on yearly only. Office logins are free. Extra technicians after 20 are $19.99 a month.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Field Desk prices by plan and term</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Monthly</th>
+              <th scope="col">Quarterly, 15% off</th>
+              <th scope="col">Yearly, 25% off</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Solo, 1 tech</th><td>$99.00/mo</td><td>$252/qtr</td><td>$891/yr. Setup waived.</td></tr>
+            <tr><th scope="row">Crew, up to 5</th><td>$299.99/mo</td><td>$765/qtr</td><td>$2,699/yr</td></tr>
+            <tr><th scope="row">Pro, up to 10</th><td>$499.99/mo</td><td>$1,275/qtr</td><td>$4,499/yr</td></tr>
+            <tr><th scope="row">Fleet, up to 20</th><td>$749.00/mo</td><td>$1,910/qtr</td><td>$6,740/yr</td></tr>
+          </tbody>
+        </table>
+      </div>
       <div class="prices">
-        <article class="price">
-          <h3>Solo</h3>
-          <b>$99.00/mo</b>
-          <p>1 tech. $199.99 setup, or $0 with a 12-month commitment.</p>
-          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=solo">Start Solo</a>
-        </article>
-        <article class="price pop">
-          <span class="pop-tag">Most popular</span>
-          <h3>Crew</h3>
-          <b>$299.99/mo</b>
-          <p>Up to 5 techs. $0 setup. No contract.</p>
-          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew">Start Crew</a>
-        </article>
-        <article class="price">
-          <h3>Pro</h3>
-          <b>$499.99/mo</b>
-          <p>Up to 10 techs. $0 setup. No contract.</p>
-          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=pro">Start Pro</a>
-        </article>
-        <article class="price">
-          <h3>Fleet</h3>
-          <b>$749.00/mo</b>
-          <p>Up to 20 techs. $0 setup. No contract. +$19.99 each extra tech.</p>
-          <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=fleet">Start Fleet</a>
-        </article>
+        <article class="price"><h3>Solo</h3><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=solo">Start Solo</a></article>
+        <article class="price pop"><span class="pop-tag">Most popular</span><h3>Crew</h3><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew">Start Crew</a></article>
+        <article class="price"><h3>Pro</h3><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=pro">Start Pro</a></article>
+        <article class="price"><h3>Fleet</h3><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=fleet">Start Fleet</a></article>
+      </div>
+      <div class="sub">
+        <p>One code per order. TREND25 is 25% off the first monthly payment. TREND15 is 15% off the first monthly payment. Neither code works on a quarterly or yearly price.</p>
+        <p>Refer a company. They get one month off Crew, Pro, or Fleet, paid yearly. Solo is not included. Ask us for the invite. We email it to the new company. One use. It expires in 14 days. The code is not printed on this page.</p>
+        <p>Cancel in the Stripe customer portal. That stops the next renewal. A month, quarter, or year already paid is not refunded. The Solo setup fee is not refunded after the shop is opened.</p>
       </div>
     </section>
     <section class="faq" aria-labelledby="faq-title">
@@ -525,7 +528,7 @@
       </details>
       <details>
         <summary>How much does Field Desk cost?</summary>
-        <p>Solo is $99 a month for 1 technician. Crew is $299.99 for up to 5. Pro is $499.99 for up to 10. Fleet is $749 for up to 20. Extra technicians after 20 are $19.99 each. Office and dispatcher logins are free on every plan.</p>
+        <p>Monthly is Solo $99, Crew $299.99, Pro $499.99, or Fleet $749. Quarterly is 15% off. Yearly is 25% off: Solo $891, Crew $2,699, Pro $4,499, Fleet $6,740. Solo does not get a free extra month. A referral month is only for a new Crew, Pro, or Fleet yearly plan. We email that code to the new company. It is one use and lasts 14 days. Extra technicians after 20 are $19.99. Office logins are free.</p>
       </details>
       <details>
         <summary>How do I try it, and how do I put it on my phone?</summary>
