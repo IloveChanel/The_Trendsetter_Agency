@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140" role="img" aria-label="AutoApply AI">
+  <title>AutoApply AI</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2044"/>
+      <stop offset="1" stop-color="#081530"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#20d9ff"/>
+      <stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10 20)">
+    <rect x="0" y="0" width="100" height="100" rx="22" fill="url(#tile)"/>
+    <rect x="26" y="22" width="44" height="58" rx="5" fill="#ffffff"/>
+    <rect x="33" y="42" width="22" height="5" rx="2.5" fill="#20d9ff"/>
+    <rect x="33" y="56" width="30" height="5" rx="2.5" fill="#c4e2f0"/>
+  </g>
+  <g transform="translate(10 20)">
+    <path d="M50 66 L74 42 L82 50 L58 74 Z" fill="url(#spark)"/>
+    <path d="M68 30 L90 26 L86 48 Z" fill="url(#spark)"/>
+  </g>
+  <text x="130" y="76" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#ffffff">AutoApply</text>
+  <text x="366" y="76" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#20d9ff">AI</text>
+  <text x="131" y="103" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing=".5" fill="#8fb0c8">JOB APPLICATION FILLER FOR CHROME</text>
+</svg>
