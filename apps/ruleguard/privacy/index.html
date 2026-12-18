@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RuleGuard Privacy Policy — The Trendsetter Agency LLC</title>
+    <meta name="description" content="RuleGuard privacy policy: local draft scanning, optional customer-supplied AI, billing, local audit records, and data removal." />
+    <link rel="canonical" href="https://www.thetrendsetteragency.com/apps/ruleguard/privacy/" />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; background: #f8fafc; color: #0f172a;
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      }
+      header { background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #4338ca 100%); color: #fff; padding: 48px 24px; }
+      header .wrap { max-width: 760px; margin: 0 auto; display: flex; gap: 16px; align-items: center; }
+      header h1 { font-size: 26px; margin: 0; letter-spacing: -0.01em; }
+      header p { margin: 4px 0 0; color: #c7d2fe; font-size: 14px; }
+      main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+      h2 { font-size: 18px; margin: 32px 0 8px; }
+      p, li { font-size: 15px; }
+      table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+      th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+      th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #475569; }
+      code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+      .callout { border-left: 4px solid #4338ca; background: #eef2ff; padding: 12px 16px; border-radius: 8px; margin: 16px 0; }
+      footer { border-top: 1px solid #e2e8f0; margin-top: 40px; padding-top: 16px; color: #64748b; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.5 4.5 5.4v6.1c0 4.6 3.1 8.4 7.5 9.6 4.4-1.2 7.5-5 7.5-9.6V5.4L12 2.5Z" fill="rgba(255,255,255,0.16)" stroke="#fff" stroke-width="1.4" />
+          <path d="m8.4 11.8 2.4 2.4 4.6-4.7" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div>
+          <h1>RuleGuard Privacy Policy</h1>
+          <p>The Trendsetter Agency LLC · Extension version 1.0.0 · Last updated 15 December 2026</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <p>
+        RuleGuard is a compliance checker for real estate and finance outreach. It runs inside Gmail,
+        LinkedIn and Facebook, checks the draft you are writing against Fair Housing, FINRA and spam
+        dictionaries, and shows a small status badge.
+      </p>
+
+      <div class="callout">
+        <strong>Short version.</strong> Keyword scanning runs 100% on your device. RuleGuard does not
+        send your draft anywhere while you type. Your draft text leaves the browser only when you click
+        <em>1-Click Compliant Rewrite</em>, and then only to the OpenAI or Anthropic endpoint you
+        configured with your own API key.
+      </div>
+
+      <h2>1. What the extension can access</h2>
+      <p>RuleGuard requests the minimum permissions it needs. It does not request access to all sites.</p>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why it is needed</th><th>What it reads</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>storage</code></td>
+            <td>Save your settings, your AI key, your license and the local audit log.</td>
+            <td>Only the values RuleGuard writes to <code>chrome.storage.local</code>.</td>
+          </tr>
+          <tr>
+            <td><code>https://mail.google.com/*</code></td>
+            <td>Read the Gmail compose box to check the draft.</td>
+            <td>Text inside the open compose box. Nothing else on the page.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.linkedin.com/*</code></td>
+            <td>Read the LinkedIn message and post compose box.</td>
+            <td>Text inside the open compose box. Nothing else on the page.</td>
+          </tr>
+          <tr>
+            <td><code>https://www.facebook.com/*</code></td>
+            <td>Read the Facebook message compose box.</td>
+            <td>Text inside the open compose box. Nothing else on the page.</td>
+          </tr>
+          <tr>
+            <td><code>https://api.openai.com/*</code></td>
+            <td>Send a rewrite request to OpenAI, using your key, after you click Rewrite.</td>
+            <td>Only the request RuleGuard builds for that click.</td>
+          </tr>
+          <tr>
+            <td><code>https://api.anthropic.com/*</code></td>
+            <td>Send a rewrite request to Anthropic (Claude), using your key, after you click Rewrite.</td>
+            <td>Only the request RuleGuard builds for that click.</td>
+          </tr>
+          <tr>
+            <td>Optional <code>https://*/*</code></td>
+            <td>Fetch a Brokerage rule pack from the HTTPS origin you enter and approve when you click Sync.</td>
+            <td>Only the JSON rule-pack response from that approved origin. No draft text or page content.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        RuleGuard has no remote code, no analytics, no advertising, no tracking pixels and no
+        third-party scripts. It does not read your inbox, your contacts, your browsing history or your
+        cookies.
+      </p>
+
+      <h2>2. Local scanning</h2>
+      <p>
+        The keyword dictionaries (Fair Housing Act restricted phrases, FINRA and lending red flags, and
+        outbound spam triggers) ship inside the extension. Every scan is a local phrase or bounded-regex match, and phrase matching
+        ignores case and punctuation. No network request is made during scanning. You can confirm this
+        in the browser DevTools network panel, or in the automated tests in the source repository.
+      </p>
+
+      <p>
+        Brokerage rule-pack sync is also optional. If you enter a rule-pack URL and click Sync,
+        Chrome asks for access to that HTTPS origin only. RuleGuard fetches a JSON rules file from that
+        origin, validates it and stores the valid pack locally. The request contains the URL and
+        standard browser request metadata, not your draft, page content or AI key. The Worker team
+        dictionary endpoint remains closed until license-to-team authorization is available.
+      </p>
+
+      <h2>3. The optional AI rewrite</h2>
+      <p>
+        The rewrite feature is off by default and needs a Solo or Brokerage plan plus your own provider key. The key
+        is stored in <code>chrome.storage.local</code> on your device and is sent only to the provider
+        you selected, as the authorization header of that request.
+      </p>
+      <p>
+        When you click <em>1-Click Compliant Rewrite</em>, RuleGuard sends the current draft text and a
+        fixed instruction prompt to the provider endpoint you chose. The provider's own privacy policy
+        and terms then apply to that text. If you never click the button, no draft text is transmitted.
+      </p>
+
+      <h2>4. License verification</h2>
+      <p>
+        If you activate a paid license, RuleGuard sends the license key (for example
+        <code>RG-ABCD-1234-EFGH</code>) to our Cloudflare Worker at
+        <code>ruleguard-api.autoapplyai.workers.dev</code>. The worker checks the key against a
+        Cloudflare D1 database. The key is reverified before paid features are enabled. The request includes the key and standard network metadata; it never includes draft text, page content
+        or browsing data. After a Stripe checkout, our Worker stores the checkout email, license key,
+        plan, status, expiry and Stripe customer, subscription and checkout-session identifiers to issue
+        and maintain the license. Without a paid key, RuleGuard makes no license-verification request
+        to our servers.
+      </p>
+
+      <h2>5. Local audit log</h2>
+      <p>
+        When a compose box loses focus, RuleGuard can store one row in the local audit log: time, site,
+        badge result, the rule ids that matched, and a preview of up to 160 characters of the draft.
+        The log stays in <code>chrome.storage.local</code>, holds at most 500 rows, and is never
+        uploaded. You can export it as CSV or JSON, or delete it, from the extension settings.
+      </p>
+
+      <h2>6. Data we never collect</h2>
+      <ul>
+        <li>Email contents beyond the open compose box.</li>
+        <li>Names, addresses, phone numbers or any contact list.</li>
+        <li>Browsing history, cookies, tabs, bookmarks or downloads.</li>
+        <li>Keystrokes outside the compose box.</li>
+        <li>Analytics, device identifiers or advertising IDs.</li>
+      </ul>
+
+      <h2>7. Data retention and removal</h2>
+      <p>
+        Settings, the AI key, the license key and the audit log live on your device. To remove them,
+        open the RuleGuard settings page and use <em>Clear</em> in the audit section and <em>Remove</em>
+        next to your key, or uninstall the extension. Uninstalling removes all local RuleGuard data.
+      </p>
+
+      <h2>8. Billing</h2>
+      <p>
+        Paid plans (Solo $24/month, Brokerage $69/month) are sold through Stripe. Stripe handles the
+        payment details; The Trendsetter Agency LLC never sees your card number. Stripe's privacy policy
+        applies to checkout.
+      </p>
+
+      <h2>9. Children</h2>
+      <p>RuleGuard is a business tool for licensed real estate and finance professionals. It is not directed to children under 13.</p>
+
+      <h2>10. Changes</h2>
+      <p>
+        If this policy changes, the new version is published at
+        <a href="https://www.thetrendsetteragency.com/apps/ruleguard/privacy/">https://www.thetrendsetteragency.com/apps/ruleguard/privacy/</a> with a
+        new "last updated" date.
+      </p>
+
+      <h2>11. Contact</h2>
+      <p>
+        The Trendsetter Agency LLC<br />
+        Email: <a href="mailto:michelletrendsetters@gmail.com">michelletrendsetters@gmail.com</a><br />
+        Website: <a href="https://thetrendsetteragency.com">thetrendsetteragency.com</a>
+      </p>
+
+      <footer>
+        RuleGuard is a helper, not legal advice. Always confirm your marketing and outreach with your
+        broker, compliance officer or counsel.
+      </footer>
+    </main>
+  </body>
+</html>
