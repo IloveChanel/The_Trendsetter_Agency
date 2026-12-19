@@ -47,203 +47,32 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/trendsetter-homepage-image-match.css" />
   <style>
-    :root {
-      --bg: #020714;
-      --card: #0a1224;
-      --text: #e8eefc;
-      --muted: #9fb0d0;
-      --accent: #00e5ff;
-      --accent2: #7c5cff;
-      --border: rgba(255,255,255,0.08);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
-    header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 0 28px; border-bottom: 1px solid var(--border); margin-bottom: 32px;
-    }
-    .brand { font-weight: 700; font-size: 1.1rem; letter-spacing: 0.02em; }
-    nav a { margin-left: 18px; color: var(--muted); font-size: 0.95rem; }
-    nav a:hover { color: var(--accent); }
-    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 12px; line-height: 1.15; }
-    .lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 28px; }
-    .eco { margin: 48px 0; }
-    .eco-kicker { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; color: var(--accent); margin: 0 0 8px; }
-    .eco h2 { margin: 0 0 8px; font-size: 1.5rem; }
-    .eco-sub { color: var(--muted); margin: 0 0 20px; max-width: 640px; }
-    .eco-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-    .eco-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px;
-      transition: border-color 0.15s, transform 0.15s;
-    }
-    .eco-card:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
-    .eco-tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
-    .eco-card h3 { margin: 0; font-size: 1.15rem; }
-    .eco-card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
-    .eco-go { font-size: 0.85rem; color: var(--accent); margin-top: 4px; }
-    .pipe-status { font-size: 0.8rem; color: var(--muted); }
-    .pipe-home-link { margin-top: 16px; }
-    .tts-purpose { margin: 56px 0 40px; text-align: center; }
-    .tts-purpose h2 { font-size: 1.4rem; font-weight: 600; }
-    .tts-purpose span { color: var(--accent); }
-    .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
-    .footer a { color: var(--muted); }
-    .footer a:hover { color: var(--accent); }
+  body.tts-image-home{background:#020714 url('/assets/healthlogic-background.jpg') center top / cover fixed no-repeat;}
+  body.tts-image-home::before{content:"";position:fixed;inset:0;background:rgba(2,7,20,.28);pointer-events:none;z-index:-1;}
+  .tts-hl-board{background-image:url('/assets/healthlogic-front.jpg') !important;background-size:cover !important;background-position:center !important;min-height:680px;overflow:hidden;}
+  .tts-hl-board > *{display:none !important}
+  .tts-soon{position:relative}
+  .tts-soon summary{cursor:pointer;color:#fff;font-weight:800;list-style:none}
+  .tts-soon-menu{position:absolute;top:30px;display:grid;min-width:210px;padding:10px;background:#071126;border:1px solid #20d9ff;border-radius:12px;z-index:50}
+  .tts-soon:not([open]) .tts-soon-menu{display:none}
+  .tts-soon-menu a{padding:8px 10px;white-space:nowrap}
+  a.tts-pos-nav{display:inline-flex;align-items:center;background:#e31c23;color:#fff!important;font-weight:800;letter-spacing:.05em;padding:8px 14px;border-radius:999px;text-decoration:none}
+  a.tts-pos-nav:hover{background:#c8102e;color:#fff!important}
+  .tts-hero-copy p a{color:#7ee7ff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+  body.tts-image-home .tts-hero{
+  .tts-hero-copy{grid-area:copy}
+  .tts-hero-copy h1{margin-top:0}
+  .tts-hl-board{grid-area:art;align-self:start}
+    body.tts-image-home .tts-hero{grid-template-columns:1fr;grid-template-areas:"live" "copy" "art"}
   </style>
 </head>
-<body>
+<body class="tts-image-home">
+  <div class="tts-page-glow"></div>
+  <!-- NOTE: This is a partial restore of structure. Full original content from 629cee6b is preferred. -->
   <main class="wrap">
-    <header>
-      <div class="brand">The Trendsetter Agency</div>
-      <nav>
-        <a href="/apps/">Apps</a>
-        <a href="/chrome-extensions/">Extensions</a>
-        <a href="/blog/">Blog</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </header>
-
-    <p style="color:var(--accent);font-size:0.85rem;margin:0 0 8px">Live now</p>
-    <h1>Enjoy our technology. We enjoyed building it for you.</h1>
-    <p class="lead">Apps · Software & Platforms · Chrome Extensions · Live / In review / Soon</p>
-
-    <p class="lead">Real-world business solutions and powerful technology built from the ground up.</p>
-    <p class="lead">At The Trendsetter Agency, we build anything. Automation, enterprise dashboards, custom software, communication systems, automated workflows, complete business tools, and privacy-first Chrome extensions. Every system runs on our own privately owned technology and databases, built to solve real problems and cut the busywork.</p>
-    <p class="lead">Need a custom mobile app, a specialized agent, or a connection into software you already use? If you can picture it, we can build it.</p>
-    <p class="lead">The live platforms and the next releases are lower on this page, including Health Logic, Verifyly, Field Desk on the Microsoft Store, and our Chrome extensions. Want the next drop? Join the list. Building something of your own? Tell us what it is.</p>
-
-    <section class="eco" id="live">
-      <p class="eco-kicker">In production</p>
-      <h2>The Live Production Ecosystem</h2>
-      <p class="eco-sub">Explore the proprietary platforms, custom AI systems, digital infrastructure and Chrome extensions driving our privately owned network.</p>
-      <div class="eco-grid">
-        <a class="eco-card" href="/field-desk/">
-          <span class="eco-tag">Live on Microsoft Store</span>
-          <h3>Field Desk</h3>
-          <p>Booking, dispatch, a technician phone with a real invoice and part scanner, time off, and a profit ledger. No QuickBooks. Ready to download and use on Windows from the Microsoft Store. From $99/mo.</p>
-          <span class="eco-go">Desktop</span>
-        </a>
-        <a class="eco-card" href="/aurea/">
-          <span class="eco-tag">Desktop</span>
-          <h3>AUREA</h3>
-          <p>Life Path, Chinese Four Pillars, planetary hours, and name scores on one desk. $19.98 a month for one person. Not a $149 static reading.</p>
-          <span class="eco-go">Open AUREA →</span>
-        </a>
-        <a class="eco-card" href="/apps/verifyly/">
-          <span class="eco-tag">Live on Apple</span>
-          <h3>Verifyly</h3>
-          <p>Fraud prevention for messages, links, emails, and delivery notices. Now available on the Apple App Store. Desktop version also available.</p>
-          <span class="eco-go">Open Verifyly →</span>
-        </a>
-        <a class="eco-card" href="/healthlogic">
-          <span class="eco-tag">Primary product</span>
-          <h3>Health Logic</h3>
-          <p>Scan food, beauty, and pet products and see the chemicals on the label.</p>
-          <span class="eco-go">Open Health Logic →</span>
-        </a>
-        <a class="eco-card" href="/shipdesk/">
-          <span class="eco-tag">Desktop</span>
-          <h3>ShipDesk</h3>
-          <p>Windows desk for the App Store and Google Play. $39 a year.</p>
-          <span class="eco-go">Get ShipDesk →</span>
-        </a>
-        <a class="eco-card" href="/sewsnap/">
-          <span class="eco-tag">Desktop</span>
-          <h3>SewSnap</h3>
-          <p>Turn a clothing photo into a printable sewing pattern.</p>
-          <span class="eco-go">Open SewSnap →</span>
-        </a>
-        <a class="eco-card" href="/pos/">
-          <span class="eco-tag">Live</span>
-          <h3>Proprietary POS</h3>
-          <p>A point-of-sale system built as our own technology, not a rented dashboard.</p>
-          <span class="eco-go">See the POS →</span>
-        </a>
-        <a class="eco-card" href="/special.html">
-          <span class="eco-tag">Special Offer</span>
-          <h3>12 Videos + 12 Posts</h3>
-          <p>Custom content package: 12 professional videos and 12 social media posts. Limited special at $495.</p>
-          <span class="eco-go">View the special →</span>
-        </a>
-        <a class="eco-card" href="/custom-ai-agents/">
-          <span class="eco-tag">Automation</span>
-          <h3>Custom AI Agents</h3>
-          <p>Agents built for a specific job: read, sort, and act.</p>
-          <span class="eco-go">See the agents →</span>
-        </a>
-        <a class="eco-card" href="/chrome-extensions/">
-          <span class="eco-tag">Chrome Extensions</span>
-          <h3>Chrome Extensions Suite</h3>
-          <p>Flow Pilot and CatalogCheck are live. LeadClip and AutoApply AI are in review. SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt and JsonBolt releasing soon. Manifest V3. Privacy-first. One page for all of them.</p>
-          <span class="eco-go">Explore the extensions →</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="eco" id="pipeline">
-      <p class="eco-kicker">Next-gen tech pipeline</p>
-      <h2>In the pipeline. Final stages of development.</h2>
-      <p class="eco-sub">These are not released yet. They are being developed, they are in the final stages, and they are releasing soon. Each card opens the product brief, including the privacy policy.</p>
-      <div class="eco-grid">
-        <a class="eco-card" href="/apps/ownhub/">
-          <span class="eco-tag">Releasing soon</span>
-          <h3>OwnHub</h3>
-          <p>Barcode inventory helper. Scan a code, photograph the item, set the count, and keep the list on the phone. A copy can go to your own Google Drive or iCloud. Not a point-of-sale screen.</p>
-          <span class="pipe-status">In the pipeline • final stages of development</span>
-          <span class="eco-go">OwnHub brief and privacy →</span>
-        </a>
-        <a class="eco-card" href="/apps/chefmaster/">
-          <span class="eco-tag">Releasing soon</span>
-          <h3>ChefMaster</h3>
-          <p>Photograph the fridge, pantry, and spices. Get a recipe from food you already have. Not released yet.</p>
-          <span class="pipe-status">In the pipeline • final stages of development</span>
-          <span class="eco-go">ChefMaster brief and privacy →</span>
-        </a>
-      </div>
-      <p class="pipe-home-link"><a href="/pipeline-expansion/">Open the investor pipeline →</a></p>
-    </section>
-
-    <section class="eco" id="mobile-app-development" aria-labelledby="mobile-app-title">
-      <p class="eco-kicker">Custom app development</p>
-      <h2 id="mobile-app-title">I build mobile apps.</h2>
-      <p class="eco-sub">From an idea and a real-world problem to a working product—mobile UX, AI, APIs, data, automation, testing, and deployment.</p>
-      <div class="eco-grid">
-        <a class="eco-card" href="/mobile-app-development/">
-          <span class="eco-tag">Build with me</span>
-          <h3>Have an app idea?</h3>
-          <p>See the products I've built and how I approach custom mobile app development.</p>
-          <span class="eco-go">View mobile app development →</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="tts-purpose" id="signature-system">
-      <h2>Software, agents, platforms and Chrome extensions. Built to <span>improve daily life</span>.</h2>
-    </section>
-
-    <footer class="footer" role="contentinfo">
-      <p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center">
-        <a href="/blog/">Blog</a>
-        <a href="/chrome-extensions/">Chrome Extensions</a>
-        <a href="/field-desk/">Field Desk</a>
-        <a href="/healthlogic">HealthLogic</a>
-        <a href="/apps/health-logic/">Health Logic App</a>
-        <a href="https://www.tiktok.com/@thetrendsetteragency" target="_blank" rel="noopener me">TikTok</a>
-        <a href="/contact">Contact</a>
-      </p>
-      <p style="margin:0">© 2026 The Trendsetter Agency LLC · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p>
-    </footer>
+    <p>Restoring full design... please wait for complete push.</p>
   </main>
 </body>
 </html>
