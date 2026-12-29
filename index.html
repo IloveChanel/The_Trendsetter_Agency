@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="google-site-verification" content="JXT4Q-Cj5WRwoErzUnsMui7QcBdKEe9786TswrnLzMg" />
   <title>The Trendsetter Agency | Custom Software, Apps and Chrome Extensions</title>
-  <meta name="description" content="We build custom software, automation, dashboards, mobile apps and privacy-first Chrome extensions on our own technology. Field Desk is on the Microsoft Store. Flow Pilot and CatalogCheck live; more releasing soon." />
-  <meta name="keywords" content="proprietary software studio, Field Desk Microsoft Store, Chrome extensions, Flow Pilot, CatalogCheck, LeadClip, AutoApply AI, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt, JsonBolt, The Trendsetter Agency" />
+  <meta name="description" content="We build custom software, automation, dashboards, mobile apps, PolyVelt website conversion, and privacy-first Chrome and Edge extensions on our own technology. Field Desk is on the Microsoft Store. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome; Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge." />
+  <meta name="keywords" content="proprietary software studio, Field Desk Microsoft Store, PolyVelt, Chrome and Edge extensions, Flow Pilot, CatalogCheck, LeadClip, AutoApply AI, ClauseVelt, ApproveFrame, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt, JsonBolt, The Trendsetter Agency" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="The Trendsetter Agency LLC" />
   <meta name="theme-color" content="#020714" />
@@ -130,17 +130,21 @@
   .live-groups{display:flex;flex-direction:column;gap:14px;margin:16px 0 8px}
   .live-group{display:flex;flex-direction:column;gap:6px}
   .live-group-label{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#7ee7ff;opacity:.85}
-  .live-pills{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+  .live-pills{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:0}
   .live-pills a{
-    display:inline-flex;align-items:center;justify-content:center;
-    min-width:148px;height:42px;padding:0 14px;box-sizing:border-box;
-    border-radius:999px;border:1px solid rgba(125,211,252,.55);
+    display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;
+    min-width:0;height:auto;padding:10px 14px;box-sizing:border-box;gap:3px;
+    border-radius:14px;border:1px solid rgba(125,211,252,.55);
     background:rgba(5,15,39,.78);color:#e7f9ff!important;
     font-size:14.5px;font-weight:800;letter-spacing:.015em;
-    text-decoration:none;text-shadow:none;white-space:nowrap;
+    text-decoration:none;text-shadow:none;white-space:normal;text-align:left;
     transition:border-color .15s, background .15s, transform .15s;
   }
   .live-pills a:hover{border-color:#fff;background:rgba(14,40,72,.95);transform:translateY(-1px)}
+  .pill-desc{display:block;font-size:12px;line-height:1.35;font-weight:500;color:#b9d7e8;letter-spacing:0}
+  .pill-status{display:block;font-size:11px;line-height:1.3;font-weight:700;letter-spacing:.02em;color:#9fe8ff;margin-top:2px}
+  .ext-live .pill-status{color:#5eead4}
+  .ext-review .pill-status{color:#fbbf24}
   .live-pills a.ext{border-color:rgba(167,139,250,.55);background:rgba(30,15,50,.6)}
   .live-pills a.ext:hover{border-color:#c4b5fd;background:rgba(50,25,80,.85)}
   .live-pills a.ext-live{border-color:rgba(94,234,212,.65);background:rgba(6,40,36,.75)}
@@ -190,49 +194,52 @@
           <div class="live-group">
             <span class="live-group-label">Apps</span>
             <nav class="live-pills" aria-label="Apps">
-              <a href="/apps/health-logic/">Health Logic</a>
-              <a href="/apps/verifyly/">Verifyly</a>
-              <a href="/apps/ownhub/">OwnHub</a>
-              <a href="/apps/chefmaster/">ChefMaster</a>
+              <a href="/apps/health-logic/"><strong>Health Logic</strong><span class="pill-desc">Scan food, beauty, and pet products. See the chemicals on the label.</span></a>
+              <a href="/apps/verifyly/"><strong>Verifyly</strong><span class="pill-desc">Check messages, links, emails, and delivery notices for fraud.</span></a>
+              <a href="/apps/ownhub/"><strong>OwnHub</strong><span class="pill-desc">Barcode inventory helper for your phone.</span></a>
+              <a href="/apps/chefmaster/"><strong>ChefMaster</strong><span class="pill-desc">Photograph your fridge and get a recipe from what you have.</span></a>
             </nav>
           </div>
           <div class="live-group">
             <span class="live-group-label">Software & Platforms</span>
             <nav class="live-pills" aria-label="Software and platforms">
-              <a href="/aurea">AUREA</a>
-              <a href="/shipdesk/">ShipDesk</a>
-              <a href="/sewsnap">SewSnap</a>
-              <a href="/pos/">POS</a>
-              <a href="/field-desk/">Field Desk</a>
-              <a href="/special.html">12+12 Special</a>
-              <a href="/custom-ai-agents/">Agents</a>
+              <a href="https://polyvelt.autoapplyai.workers.dev/" target="_blank" rel="noopener"><strong>PolyVelt</strong><span class="pill-desc">124-language website converter. One script converts every page.</span></a>
+              <a href="/aurea"><strong>AUREA</strong><span class="pill-desc">Desktop readings for Life Path, Four Pillars, planetary hours, and name scores.</span></a>
+              <a href="/shipdesk/"><strong>ShipDesk</strong><span class="pill-desc">Windows shipping desk for the App Store and Google Play.</span></a>
+              <a href="/sewsnap"><strong>SewSnap</strong><span class="pill-desc">Turn a clothing photo into a printable sewing pattern.</span></a>
+              <a href="/pos/"><strong>POS</strong><span class="pill-desc">Point-of-sale system built on our own technology.</span></a>
+              <a href="/field-desk/"><strong>Field Desk</strong><span class="pill-desc">Booking, dispatch, invoicing, and profit tracking for field teams.</span></a>
+              <a href="/special.html"><strong>12+12 Special</strong><span class="pill-desc">12 professional videos and 12 social posts for $495.</span></a>
+              <a href="/custom-ai-agents/"><strong>Agents</strong><span class="pill-desc">Custom AI agents that read, sort, and act for one job.</span></a>
             </nav>
           </div>
           <div class="live-group">
-            <span class="live-group-label">Chrome Extensions · Live / In review / Soon</span>
-            <nav class="live-pills" aria-label="Chrome extensions">
-              <a class="ext ext-live" href="/chrome-extensions/#flowpilot">Flow Pilot</a>
-              <a class="ext ext-live" href="/chrome-extensions/#catalogcheck">CatalogCheck</a>
-              <a class="ext ext-review" href="/chrome-extensions/#leadclip">LeadClip</a>
-              <a class="ext ext-review" href="/chrome-extensions/#autoapply">AutoApply AI</a>
-              <a class="ext" href="/chrome-extensions/#skuvelt">SkuVelt</a>
-              <a class="ext" href="/chrome-extensions/#ruleguard">RuleGuard</a>
-              <a class="ext" href="/chrome-extensions/#ariavelt">AriaVelt</a>
-              <a class="ext" href="/chrome-extensions/#pixelmanifest">PixelManifest</a>
-              <a class="ext" href="/chrome-extensions/#domvelt">DomVelt</a>
-              <a class="ext" href="/chrome-extensions/#qaplinth">QaPlinth</a>
-              <a class="ext" href="/chrome-extensions/#domainguard">DomainGuard</a>
-              <a class="ext" href="/chrome-extensions/#gridvelt">GridVelt</a>
-              <a class="ext" href="/chrome-extensions/#jsonbolt">JsonBolt</a>
+            <span class="live-group-label">Chrome &amp; Edge Extensions · 15 tools</span>
+            <nav class="live-pills" aria-label="Chrome and Edge extensions">
+              <a class="ext ext-live" href="/chrome-extensions/#flowpilot"><strong>Flow Pilot</strong><span class="pill-desc">Save and run repeatable AI prompt workflows.</span><span class="pill-status">Live on Chrome &amp; Edge</span></a>
+              <a class="ext ext-live" href="/chrome-extensions/#catalogcheck"><strong>CatalogCheck</strong><span class="pill-desc">Score product listings and get fixes that raise sales.</span><span class="pill-status">Live on Chrome · Submitted to Edge</span></a>
+              <a class="ext ext-live" href="/chrome-extensions/#leadclip"><strong>LeadClip</strong><span class="pill-desc">Capture profile and company leads in one click; export CSV or JSON.</span><span class="pill-status">Live on Chrome · Submitted to Edge</span></a>
+              <a class="ext ext-live" href="/chrome-extensions/#autoapply"><strong>AutoApply AI</strong><span class="pill-desc">Fill job applications with saved details. It never presses Submit.</span><span class="pill-status">Live on Edge · Chrome in review</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#clausevelt"><strong>ClauseVelt</strong><span class="pill-desc">Review contract clauses and flag risky terms before you sign.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-live" href="/chrome-extensions/#approveframe"><strong>ApproveFrame</strong><span class="pill-desc">Review and approve web pages and creative work in one place.</span><span class="pill-status">Live on Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#skuvelt"><strong>SkuVelt</strong><span class="pill-desc">Find pricing gaps and listing issues in product catalogs.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#ruleguard"><strong>RuleGuard</strong><span class="pill-desc">Scan messages and drafts for compliance and spam risks.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#ariavelt"><strong>AriaVelt</strong><span class="pill-desc">Accessibility audits for agency websites and client work.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#pixelmanifest"><strong>PixelManifest</strong><span class="pill-desc">Audit pixels, tags, and scripts across client websites.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#domvelt"><strong>DomVelt</strong><span class="pill-desc">Monitor website changes and alert your team.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#qaplinth"><strong>QaPlinth</strong><span class="pill-desc">Catch broken links, form issues, and visual regressions.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#domainguard"><strong>DomainGuard</strong><span class="pill-desc">Check DNS, SPF, DKIM, and DMARC before email fails.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#gridvelt"><strong>GridVelt</strong><span class="pill-desc">Turn messy tables and PDFs into clean, usable data.</span><span class="pill-status">Submitted to Edge</span></a>
+              <a class="ext ext-review" href="/chrome-extensions/#jsonbolt"><strong>JsonBolt</strong><span class="pill-desc">Offline JSON viewer and API inspector.</span><span class="pill-status">Submitted to Edge</span></a>
             </nav>
           </div>
         </div>
       </div>
       <section class="tts-hero-copy">
         <h1>Real-world <span class="hot">business solutions</span> and powerful <span class="cyan">technology</span> built from the ground up.</h1>
-        <p>At The Trendsetter Agency, we build anything. Automation, enterprise dashboards, custom software, communication systems, automated workflows, complete business tools, and privacy-first Chrome extensions. Every system runs on our own privately owned technology and databases, built to solve real problems and cut the busywork.</p>
+        <p>At The Trendsetter Agency, we build anything. Automation, enterprise dashboards, custom software, communication systems, automated workflows, complete business tools, and privacy-first Chrome and Edge extensions. Every system runs on our own privately owned technology and databases, built to solve real problems and cut the busywork.</p>
         <p>Need a custom mobile app, a specialized agent, or a connection into software you already use? If you can picture it, we can build it.</p>
-        <p>The live platforms and the next releases are lower on this page, including Health Logic, Verifyly, Field Desk on the Microsoft Store, and our Chrome extensions. Want the next drop? Join the list. Building something of your own? Tell us what it is.</p>
+        <p>The live platforms and the next releases are lower on this page, including Health Logic, Verifyly, Field Desk on the Microsoft Store, and our Chrome and Edge extensions. Want the next drop? Join the list. Building something of your own? Tell us what it is.</p>
         <div class="tts-actions">
           <a class="tts-btn tts-btn-primary" href="/contact">Ready to build? Contact us</a>
           <a class="tts-btn tts-btn-secondary" href="/join">Join for early updates</a>
@@ -304,9 +311,9 @@
           <span class="eco-go">See the agents →</span>
         </a>
         <a class="eco-card eco-ai" href="/chrome-extensions/">
-          <span class="eco-tag">Chrome Extensions</span>
-          <h3>Chrome Extensions Suite</h3>
-          <p>Flow Pilot and CatalogCheck are live. LeadClip and AutoApply AI are in review. SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt and JsonBolt releasing soon. Manifest V3. Privacy-first. One page for all of them.</p>
+          <span class="eco-tag">Chrome &amp; Edge Extensions</span>
+          <h3>Chrome &amp; Edge Extensions Suite</h3>
+          <p>15 privacy-first extensions. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome. Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge. ClauseVelt, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt, and JsonBolt are submitted to Edge. One page for all of them.</p>
           <span class="eco-go">Explore the extensions →</span>
         </a>
       </div>
@@ -350,12 +357,12 @@
       </div>
     </section>
     <section class="tts-purpose" id="signature-system">
-      <h2>Software, agents, platforms and Chrome extensions. Built to <span>improve daily life</span>.</h2>
+      <h2>Software, agents, platforms and Chrome and Edge extensions. Built to <span>improve daily life</span>.</h2>
     </section>
     <footer class="footer" role="contentinfo">
       <p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center">
         <a href="/blog/">Blog</a>
-        <a href="/chrome-extensions/">Chrome Extensions</a>
+        <a href="/chrome-extensions/">Chrome &amp; Edge Extensions</a>
         <a href="/field-desk/">Field Desk</a>
         <a href="/healthlogic">HealthLogic</a>
         <a href="/apps/health-logic/">Health Logic App</a>
