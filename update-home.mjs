@@ -14,7 +14,7 @@ function replaceOnce(s, a, b) {
 }
 
 // ---------- Homepage ----------
-let home = fs.readFileSync(homeFile, 'utf8');
+let home = fs.readFileSync(homeFile, 'utf8').replace(/\r\n/g, '\n');
 if (!home.includes('class="pill-desc"')) {
   home = replaceOnce(home,
     'content="We build custom software, automation, dashboards, mobile apps and privacy-first Chrome extensions on our own technology. Field Desk is on the Microsoft Store. Flow Pilot and CatalogCheck live; more releasing soon."',
@@ -115,7 +115,7 @@ if (!home.includes('class="pill-desc"')) {
 }
 
 // ---------- Chrome extensions page ----------
-let extHtml = fs.readFileSync(extFile, 'utf8');
+let extHtml = fs.readFileSync(extFile, 'utf8').replace(/\r\n/g, '\n');
 if (!extHtml.includes('id="clausevelt"')) {
   const reps = [
     ['<title>Chrome Extensions | Flow Pilot, CatalogCheck, LeadClip, AutoApply AI & More | The Trendsetter Agency</title>',
