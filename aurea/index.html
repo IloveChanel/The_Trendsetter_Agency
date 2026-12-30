@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta name="referrer" content="no-referrer">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>AUREA — Numerology, BaZi & Precision Life Timing Analytics</title>
@@ -287,9 +288,31 @@
       }).then(async response => {
         if (!response.ok) throw new Error("verification unavailable");
         const result = await response.json();
-        banner.textContent = result.ok
-          ? "AUREA subscription confirmed. Open the AUREA desk on your computer."
-          : "Your AUREA subscription could not be confirmed. Please check your checkout and try again.";
+        if (!result.ok) {
+          banner.textContent = "Your AUREA subscription could not be confirmed. Please check your checkout and try again.";
+          return;
+        }
+        banner.textContent = "AUREA subscription confirmed. Copy and save your private activation code, then paste it into the AUREA desk.";
+        const code = params.get("session_id");
+        const copy = document.createElement("button");
+        copy.type = "button";
+        copy.textContent = "Copy activation code";
+        copy.addEventListener("click", async () => {
+          try { await navigator.clipboard.writeText(code); copy.textContent = "Copied"; }
+          catch { banner.textContent = "Copy was unavailable. Use Save activation code instead."; }
+        });
+        const save = document.createElement("button");
+        save.type = "button";
+        save.textContent = "Save activation code";
+        save.addEventListener("click", () => {
+          const url = URL.createObjectURL(new Blob([code + "\n"], { type: "text/plain" }));
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = "aurea-activation.txt";
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+        banner.after(copy, save);
       }).catch(() => {
         banner.textContent = "Subscription verification is temporarily unavailable. Please reload to retry.";
       });
@@ -297,6 +320,14 @@
       banner.textContent = "Checkout was canceled. No subscription was confirmed.";
     }
   </script>
-<script src="https://polyvelt.autoapplyai.workers.dev/polyvelt.js" data-key="191a098526c7b8a4ed401148a24b9520eb51ee63938fe605" defer></script>
+<script>
+  if (!new URLSearchParams(location.search).has("session_id")) {
+    const script = document.createElement("script");
+    script.src = "https://polyvelt.autoapplyai.workers.dev/polyvelt.js";
+    script.dataset.key = "191a098526c7b8a4ed401148a24b9520eb51ee63938fe605";
+    script.defer = true;
+    document.body.append(script);
+  }
+</script>
 </body>
 </html>
