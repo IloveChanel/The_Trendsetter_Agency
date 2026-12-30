@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Chrome &amp; Edge Extensions | Flow Pilot, CatalogCheck, LeadClip, ClauseVelt, ApproveFrame &amp; More | The Trendsetter Agency</title>
-  <meta name="description" content="Privacy-first Manifest V3 Chrome and Edge extensions from The Trendsetter Agency. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome. Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge. ClauseVelt, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, Site Testing, DomainGuard, GridVelt, and JsonBolt are submitted to Edge." />
+  <meta name="description" content="Privacy-first Manifest V3 Chrome and Edge extensions from The Trendsetter Agency. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome. Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge. ClauseVelt, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt, and JsonBolt are submitted to Edge. Site Testing is a separate Chrome QA product." />
   <meta name="keywords" content="Chrome and Edge extensions, Flow Pilot, CatalogCheck, LeadClip, AutoApply AI, ClauseVelt, ApproveFrame, SkuVelt, RuleGuard, AriaVelt, PixelManifest, DomVelt, QaPlinth, DomainGuard, GridVelt, JsonBolt, Manifest V3, privacy-first, The Trendsetter Agency" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="The Trendsetter Agency LLC" />
@@ -112,7 +112,7 @@
     <header class="ext-hero">
       <span class="ext-pill">Chrome &amp; Edge Extensions • Manifest V3</span>
       <h1>Powerful tools. <span>Privacy first.</span></h1>
-      <p class="ext-lead">16 Chrome and Edge extensions and QA tools that save real work time. Each one does one job exceptionally well, asks for the fewest permissions the browser allows, and keeps your data on your device unless you choose otherwise. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome. Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge. The rest are submitted to Edge.</p>
+      <p class="ext-lead">16 Chrome and Edge extensions and QA tools that save real work time. Each one does one job exceptionally well, asks for the fewest permissions the browser allows, and keeps your data on your device unless you choose otherwise. Flow Pilot, CatalogCheck, and LeadClip are live on Chrome. Flow Pilot, AutoApply AI, and ApproveFrame are live on Edge. The other submitted tools are in Edge review; Site Testing is listed separately as a paid Chrome QA extension.</p>
       <div class="ext-legend" aria-label="Status legend">
         <span><i class="dot-live"></i> Live on Chrome or Edge</span>
         <span><i class="dot-review"></i> Submitted to Edge</span>
@@ -326,7 +326,7 @@
         <p style="margin:0 0 12px;color:#e8f4ff;font-weight:700">Operator: The Trendsetter Agency LLC · Contact: MichelleTrendsetters@gmail.com</p>
         <ul>
           <li><strong>Local by default.</strong> Leads, workflows, drafts, JSON trees, settings, and any AI keys live in <code>chrome.storage.local</code> or IndexedDB on the user’s computer. We do not operate a central database of user content for these extensions.</li>
-          <li><strong>Minimal permissions.</strong> Typical set: <code>activeTab</code>, <code>storage</code>, <code>scripting</code>. Host permissions are limited to the sites an extension actually needs, or are optional until the user enables a feature. No <code><all_urls></code>, no history, no tabs permission for background reading.</li>
+          <li><strong>Permissions are product-specific.</strong> Each extension requests the permissions its features require. Site Tester uses <code>activeTab</code>, <code>tabs</code>, <code>sidePanel</code>, <code>storage</code>, <code>cookies</code> and <code>scripting</code>, with optional host access for sites the user chooses to test. It does not use those permissions to silently crawl unrelated sites. See the <a href="/site-testing/privacy/">Site Testing privacy policy</a> for the complete explanation.</li>
           <li><strong>No background scraping.</strong> Page content is read only after the user clicks the toolbar icon or takes an explicit in-extension action. Nothing is collected from pages the user is not actively using the extension on.</li>
           <li><strong>AI keys stay on-device.</strong> When an extension offers optional AI features, the user’s provider key never leaves the browser. Requests go directly from the browser to the provider the user chose.</li>
           <li><strong>Payments.</strong> Paid plans are processed by Stripe. We receive subscription status and a license identifier. We do not store card numbers. License checks send only the key or plan token — not page content or personal data.</li>
