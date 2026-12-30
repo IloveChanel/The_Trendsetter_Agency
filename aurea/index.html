@@ -277,8 +277,24 @@
     </div>
   </div>
   <script>
-    if (new URLSearchParams(location.search).get("paid") === "1") {
-      document.getElementById("paid").textContent = "Payment received. Open the AUREA desk on your computer.";
+    const params = new URLSearchParams(location.search);
+    const banner = document.getElementById("paid");
+    if (params.get("checkout") === "success" && params.get("session_id")) {
+      banner.textContent = "Checking your AUREA subscription…";
+      fetch("/api/aurea-verify", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ sessionId: params.get("session_id") }), cache: "no-store"
+      }).then(async response => {
+        if (!response.ok) throw new Error("verification unavailable");
+        const result = await response.json();
+        banner.textContent = result.ok
+          ? "AUREA subscription confirmed. Open the AUREA desk on your computer."
+          : "Your AUREA subscription could not be confirmed. Please check your checkout and try again.";
+      }).catch(() => {
+        banner.textContent = "Subscription verification is temporarily unavailable. Please reload to retry.";
+      });
+    } else if (params.get("checkout") === "cancel") {
+      banner.textContent = "Checkout was canceled. No subscription was confirmed.";
     }
   </script>
 <script src="https://polyvelt.autoapplyai.workers.dev/polyvelt.js" data-key="191a098526c7b8a4ed401148a24b9520eb51ee63938fe605" defer></script>
