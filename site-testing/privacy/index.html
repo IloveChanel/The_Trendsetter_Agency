@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site Testing Privacy Policy | The Trendsetter Agency</title>
+  <meta name="description" content="Privacy policy for Site Tester (Site Testing), a Chrome extension for website crawling and QA. Explains permissions, local storage, optional AI transfers, and Stripe licensing." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://www.thetrendsetteragency.com/site-testing/privacy/" />
+  <style>
+    :root{color-scheme:light;--ink:#101827;--muted:#536174;--line:#e5eaf0;--brand:#2450d8;--soft:#f5f8fc}
+    *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:860px;margin:0 auto;padding:44px 24px 72px}header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:28px}
+    .mark{display:flex;align-items:center;gap:10px;font-weight:800}.mark span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--brand);color:#fff}
+    h1{font-size:clamp(30px,5vw,42px);line-height:1.15;margin:18px 0 8px}h2{font-size:21px;margin:34px 0 8px}h3{font-size:17px;margin:22px 0 6px}
+    p,li{color:#293548}.muted{color:var(--muted);font-size:14px}.lede{font-size:18px;color:var(--muted)}
+    .callout{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:20px 0}
+    a{color:var(--brand)}code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:13px}
+    table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:10px 8px}th{width:28%;color:var(--muted)}
+    footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+<main>
+  <header><div class="mark"><span>ST</span> Site Testing · Site Tester</div><h1>Privacy Policy</h1><p class="muted">Effective 30 December 2026 · Applies to the Site Tester Chrome extension, its Site Testing features and the Site Tester license service.</p></header>
+  <p class="lede">Site Tester is a browser-based website QA tool. This policy explains what the extension reads while you run a test, what it stores in your browser, and what is sent to outside services only when you choose an optional feature or purchase a subscription.</p>
+  <div class="callout"><strong>In short:</strong> Your crawl results, run history, screenshots, settings and AI provider key are stored in your Chrome profile. Site Tester sends license and billing requests to its license service. If you turn on AI assistance, the prompt and selected testing context are sent to the AI provider you configured. You decide whether to export or share reports.</div>
+
+  <h2>1. Publisher and contact</h2>
+  <p>Site Tester is a product of The Trendsetter Agency LLC. For privacy questions or requests concerning license-service records, contact <a href="mailto:privacy@trendsetteragency.com">privacy@trendsetteragency.com</a>.</p>
+
+  <h2>2. Browser permissions</h2>
+  <p>The extension is built for Chrome using Manifest V3. Its manifest declares the following permissions:</p>
+  <table>
+    <tr><th><code>activeTab</code></th><td>Allows temporary access to the tab you choose when you start a test or use the extension.</td></tr>
+    <tr><th><code>tabs</code></th><td>Lets the extension identify and navigate the tabs it opens for a configured crawl and track the active test tab.</td></tr>
+    <tr><th><code>sidePanel</code></th><td>Displays the Site Tester interface in Chrome’s side panel.</td></tr>
+    <tr><th><code>storage</code></th><td>Stores settings, license state, run state, saved configurations and run history in the browser profile.</td></tr>
+    <tr><th><code>scripting</code></th><td>Injects the test and diagnostic scripts into pages on a site you have authorized for testing.</td></tr>
+    <tr><th><code>cookies</code></th><td>Supports the Field Desk preset’s session-cookie compatibility for the supported Field Desk environment. Cookie operations are performed by the extension in the browser for that feature; cookie values are not included in Site Tester license requests.</td></tr>
+  </table>
+  <p>The manifest declares optional host access for websites. Site Tester asks for access to the site you choose rather than requiring permanent access to every site at installation. The license service host is separately declared for subscription checks.</p>
+
+  <h2>3. Website information processed during a test</h2>
+  <p>When you authorize a website and start a run, Site Tester may process information needed to inspect the pages and report test results, including:</p>
+  <ul>
+    <li>Page addresses and same-site links visited by the configured crawler.</li>
+    <li>Page structure and visible control labels needed to identify buttons, tabs, toggles, dialogs and forms.</li>
+    <li>Form field metadata and generated fake test values used for validation checks. Sensitive fields—including passwords, payment-card details, account numbers and one-time codes—are protected and not filled by the test runner.</li>
+    <li>JavaScript exceptions, unhandled promise errors, console errors, failed network request URLs, methods and response statuses.</li>
+    <li>Optional screenshots captured when a failure is detected.</li>
+    <li>Run timestamps, check names, outcomes and comparison fingerprints used for local run history.</li>
+  </ul>
+  <p>Site Tester does not operate a central service that receives or stores your crawled website content or reports. Use the extension only on websites and environments you own or are authorized to test.</p>
+
+  <h2>4. Local storage and retention</h2>
+  <p>Settings, selected AI provider, AI API key, crawl preferences, run state, test results, screenshots, run history and Agency saved configurations are stored in Chrome extension storage on your device. These records remain in your browser profile until you clear them, remove the extension or otherwise delete the relevant browser data. You control whether to export or share a report.</p>
+
+  <h2>5. Optional AI assistance</h2>
+  <p>AI assistance is optional. If enabled, Site Tester sends the prompt and relevant test context needed for the requested suggestion or summary directly to the provider you selected. Supported providers in the current extension include Google Gemini, Groq, OpenRouter, OpenAI, Anthropic Claude, Cohere, SambaNova, DeepSeek, Mistral and a local Ollama endpoint. Each provider processes information under its own privacy terms. Do not include secrets, customer personal data or confidential production information in AI-assisted tests.</p>
+  <p>Your provider API key is stored in local extension storage and is used to authenticate requests to the provider you chose. It is not sent to the Site Tester license service. AI output cannot override the extension’s safety rules.</p>
+
+  <h2>6. License, subscription and Stripe billing</h2>
+  <p>When you check, activate or manage a paid license, the extension sends the license code (or the selected plan for checkout) to the Site Tester service at <code>stripe-webhook-router.autoapplyai.workers.dev</code>. The service uses the code to verify subscription status and return the applicable plan tier. Website crawl content, screenshots, form values and QA reports are not included in these license requests.</p>
+  <p>Checkout is hosted by Stripe. Stripe collects and processes payment details and billing information under Stripe’s privacy policy. The Site Tester service maintains subscription and license records needed to provide access, including a license hash, subscription identifier, customer identifier, plan tier and subscription status. The service also records Stripe event identifiers for webhook idempotency and rate-limit counters using a keyed hash of the request IP, action and time window. Card numbers are handled by Stripe and are not stored by Site Tester.</p>
+
+  <h2>7. Sharing and disclosure</h2>
+  <p>Site Tester does not sell personal information and does not include advertising or analytics SDKs. Information leaves the browser only when needed for a feature you choose, such as a configured AI request, a license or checkout request, or an export you initiate. If you share an exported report, the recipient will receive the contents of that report.</p>
+
+  <h2>8. Security</h2>
+  <p>License and checkout requests use HTTPS. Stripe webhook events are signature-verified by the billing router before product-specific processing. The extension uses Manifest V3 and does not load remote executable code. Keep Chrome, your operating system and any AI provider keys secure. No online service or local device can be guaranteed completely secure.</p>
+
+  <h2>9. Children</h2>
+  <p>Site Tester is a professional website-testing tool and is not directed to children.</p>
+
+  <h2>10. Your choices and requests</h2>
+  <p>You can disable AI assistance, remove your AI key, clear extension data in Chrome, stop a test, limit crawl scope, and choose not to export reports. For requests about server-side license or billing records, email <a href="mailto:privacy@trendsetteragency.com">privacy@trendsetteragency.com</a>. Some transaction records may be retained where required for accounting, security or legal obligations.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy when the extension or its data practices change. The effective date above will be revised when a material update is published.</p>
+  <footer><p>© 2026 The Trendsetter Agency LLC · Site Testing / Site Tester</p><p><a href="/site-testing/">Back to Site Testing</a> · <a href="/">Agency home</a> · <a href="mailto:privacy@trendsetteragency.com">Privacy contact</a></p></footer>
+</main>
+</body>
+</html>
