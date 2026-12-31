@@ -3,99 +3,186 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Field Desk | On the Microsoft Store | Housecall Pro & Jobber Alternative from $99/mo</title>
-  <meta name="description" content="Field Desk is live on the Microsoft Store. Flat-rate field service software for HVAC, plumbing, and electrical shops. QR booking, technician phone with invoice and barcode scanner, profit ledger. From $99/mo. Ready to download and use on Windows." />
-  <meta name="robots" content="index, follow" />
+  <title>Field Desk | Field Service Software for HVAC, Plumbing & Electrical Teams</title>
+  <meta name="description" content="Run bookings, dispatch, technician work, invoices and job profitability in one field-service platform. Field Desk by The Trendsetter Agency." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="author" content="The Trendsetter Agency LLC" />
   <meta name="theme-color" content="#020617" />
-  <link rel="canonical" href="https://www.thetrendsetteragency.com/field-desk" />
-  <meta property="og:title" content="Field Desk | Available on the Microsoft Store" />
-  <meta property="og:description" content="Booking, dispatch, technician phone, profit ledger. From $99/mo. Download on Windows from the Microsoft Store." />
-  <meta property="og:url" content="https://www.thetrendsetteragency.com/field-desk" />
+  <link rel="canonical" href="https://www.thetrendsetteragency.com/field-desk/" />
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="Field Desk | One connected system for the office and the field" />
+  <meta property="og:description" content="Stop juggling booking, dispatch, technician updates and job costs across separate tools. See how Field Desk brings the work together." />
+  <meta property="og:url" content="https://www.thetrendsetteragency.com/field-desk/" />
   <meta property="og:image" content="https://www.thetrendsetteragency.com/assets/field-desk-og.jpg" />
   <link rel="stylesheet" href="/assets/trendsetter-homepage-image-match.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" />
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Field Desk",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Windows, Web, iOS, Android",
-    "installUrl": "https://apps.microsoft.com/search?query=Field%20Desk%20Trendsetter",
-    "url": "https://www.thetrendsetteragency.com/field-desk",
-    "description": "Field service software for HVAC, plumbing, and electrical companies. Available on the Microsoft Store.",
-    "publisher": { "@type": "Organization", "name": "The Trendsetter Agency LLC" },
-    "offers": { "@type": "Offer", "price": "99.00", "priceCurrency": "USD" }
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Field Desk",
+    "applicationCategory":"BusinessApplication",
+    "operatingSystem":"Web, Windows, Android, iOS",
+    "url":"https://www.thetrendsetteragency.com/field-desk/",
+    "description":"Field service management for service businesses: customer booking, dispatch, technician mobile workflows, invoices, inventory and job profitability.",
+    "publisher":{"@type":"Organization","name":"The Trendsetter Agency LLC"},
+    "offers":[
+      {"@type":"Offer","name":"Solo","price":"99.00","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"99.00","priceCurrency":"USD","unitText":"MONTH"}},
+      {"@type":"Offer","name":"Crew","price":"299.99","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"299.99","priceCurrency":"USD","unitText":"MONTH"}},
+      {"@type":"Offer","name":"Pro","price":"499.99","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"499.99","priceCurrency":"USD","unitText":"MONTH"}},
+      {"@type":"Offer","name":"Fleet","price":"749.00","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"749.00","priceCurrency":"USD","unitText":"MONTH"}}
+    ]
   }
   </script>
   <style>
+    :root{color-scheme:dark}
+    *{box-sizing:border-box}
     body.fd{margin:0;background:#020617;color:#f8fbff;font-family:Outfit,Inter,Segoe UI,sans-serif}
     body.fd a{text-decoration:none}
-    .shell{max-width:960px;margin:0 auto;padding:24px 20px 64px}
-    .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px}
+    .shell{max-width:1080px;margin:0 auto;padding:24px 20px 72px}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
     .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800}
-    .mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#2dd4bf;color:#042f2e;font-weight:800}
-    .quiet{color:#a8b5d8;font-weight:650}
+    .mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#2dd4bf;color:#042f2e;font-weight:800}
+    .navlinks{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+    .navlinks a,.quiet{color:#b8c7df;font-weight:650;font-size:14px}
     .kicker{display:inline-flex;padding:6px 12px;border-radius:999px;border:1px solid rgba(45,212,191,.45);background:rgba(15,23,42,.72);color:#99f6e4;font-size:13px;font-weight:700}
-    h1{font-size:clamp(36px,5vw,56px);line-height:1.02;letter-spacing:-.04em;margin:16px 0}
-    .lede{color:#d5e7f2;font-size:18px;line-height:1.55;max-width:40rem}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.02;letter-spacing:-.045em;margin:18px 0;max-width:850px}
+    h2{font-size:clamp(25px,4vw,34px);letter-spacing:-.025em;margin:0 0 12px}
+    h3{font-size:18px;margin:0 0 8px}
+    p{line-height:1.6}
+    .lede{color:#d5e7f2;font-size:18px;line-height:1.55;max-width:720px}
+    .muted{color:#a8b5d8}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 12px}
     .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;font-weight:800}
     .btn.primary{background:#2dd4bf;color:#042f2e}
-    .btn.ghost{border:1px solid rgba(148,163,184,.35);color:#f8fbff;background:rgba(15,23,42,.6)}
-    .note{color:#99f6e4;font-weight:700;margin-top:8px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:40px 0}
-    .card{border:1px solid rgba(120,220,255,.22);border-radius:18px;background:#07111f;padding:18px}
-    .card h3{margin:0 0 8px;font-size:18px}
-    .card p{margin:0;color:#d5e7f2;line-height:1.5;font-size:15px}
-    .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:16px}
-    .price{border-radius:16px;border:1px solid rgba(148,163,184,.25);background:#07111f;padding:16px}
-    .price b{display:block;font-size:26px;margin:6px 0}
+    .btn.ghost{border:1px solid rgba(148,163,184,.4);color:#f8fbff;background:rgba(15,23,42,.6)}
+    .section{margin-top:64px}
+    .section-intro{color:#bdcbe0;max-width:720px;margin-top:0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0}
+    .card{border:1px solid rgba(120,220,255,.2);border-radius:18px;background:#07111f;padding:19px}
+    .card p{margin:0;color:#cbd8e8;font-size:14px}
+    .step{display:flex;gap:13px;align-items:flex-start}
+    .num{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:9px;background:rgba(45,212,191,.16);color:#99f6e4;font-weight:800}
+    .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:22px 0}
+    .price{border-radius:17px;border:1px solid rgba(148,163,184,.27);background:#07111f;padding:18px;display:flex;flex-direction:column}
     .price.pop{border-color:#2dd4bf}
-    footer{margin-top:48px;color:#a8b5d8;font-size:14px}
+    .price b{display:block;font-size:30px;margin:8px 0 2px}
+    .price small{color:#b8c7df;line-height:1.45}
+    .price .btn{margin-top:16px}
+    .table-wrap{overflow-x:auto;border:1px solid rgba(148,163,184,.25);border-radius:15px;margin:18px 0}
+    table{border-collapse:collapse;width:100%;min-width:640px;background:#07111f}
+    th,td{text-align:left;vertical-align:top;padding:13px 14px;border-bottom:1px solid rgba(148,163,184,.18);font-size:14px;line-height:1.5}
+    th{color:#99f6e4;font-weight:750}
+    td{color:#d5e7f2}
+    .fine{font-size:12px;color:#a8b5d8}
+    .faq details{border-bottom:1px solid rgba(148,163,184,.2);padding:14px 0}
+    .faq summary{cursor:pointer;font-weight:750}
+    .faq details p{color:#cbd8e8;margin-bottom:0}
+    footer{margin-top:58px;padding-top:22px;border-top:1px solid rgba(148,163,184,.22);color:#a8b5d8;font-size:14px}
     footer a{color:#99f6e4}
+    @media(max-width:640px){.nav{align-items:flex-start;flex-direction:column;margin-bottom:34px}.navlinks{justify-content:flex-start}.section{margin-top:48px}}
   </style>
 </head>
 <body class="fd">
   <div class="shell">
     <nav class="nav" aria-label="Site">
-      <a class="brand" href="/"><span class="mark">T</span> The Trendsetter Agency</a>
-      <a class="quiet" href="/#live-production">All products</a>
+      <a class="brand" href="/" aria-label="The Trendsetter Agency home"><span class="mark">T</span><span>The Trendsetter Agency</span></a>
+      <div class="navlinks"><a href="/">Home</a><a href="/#live-production">All products</a><a href="/contact">Contact</a></div>
     </nav>
 
-    <p class="kicker">Live on Microsoft Store · Field operations</p>
-    <h1>Run your entire service company from one screen — without the $500/mo bloat.</h1>
-    <p class="lede">QR booking, the office board, the technician’s phone, and the profit ledger. One monthly price. Every feature is on from day one. <strong>Field Desk is available on the Microsoft Store</strong> and ready to download and use on Windows.</p>
+    <header>
+      <p class="kicker">Field service management · Built for the trades</p>
+      <h1>Your office, your technicians and every job — finally working from the same system.</h1>
+      <p class="lede">Field Desk helps HVAC, plumbing, electrical and other service businesses manage customer bookings, dispatch, technician work, invoices, parts and job profitability without piecing together a stack of separate tools.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start">Choose a plan &amp; purchase securely</a>
+        <a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/try">Explore the live demo</a>
+        <a class="btn ghost" href="https://apps.microsoft.com/search?query=Field%20Desk%20Trendsetter" target="_blank" rel="noopener">Find the Windows app</a>
+      </div>
+      <p class="fine">Purchasing opens Field Desk plan selection. You enter your business details, choose monthly, quarterly or annual billing, and continue to secure Stripe Checkout. Your shop is provisioned after payment is confirmed.</p>
+    </header>
 
-    <div class="actions">
-      <a class="btn primary" href="https://apps.microsoft.com/search?query=Field%20Desk%20Trendsetter" target="_blank" rel="noopener">Get on Microsoft Store</a>
-      <a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/try">Try live demo</a>
-      <a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start">Start your shop</a>
-    </div>
-    <p class="note">Windows: install from the Microsoft Store. Phone: open the technician link and add to home screen (no App Store / Google Play required).</p>
+    <section class="section">
+      <h2>The problem Field Desk solves</h2>
+      <p class="section-intro">When bookings live in one place, technician updates in another, invoices somewhere else and job costs in a spreadsheet, work gets missed and owners lose visibility. Field Desk connects the day from the first customer request through the completed job.</p>
+      <div class="grid">
+        <article class="card"><h3>Stop losing the thread</h3><p>Keep customer requests, appointment details, technician assignments and job updates connected to one work order.</p></article>
+        <article class="card"><h3>Know what is happening in the field</h3><p>Technicians can see their assigned work, update job status, record notes, attach photos and document the visit from a phone.</p></article>
+        <article class="card"><h3>See the job beyond the invoice</h3><p>Track labor, parts cost, customer pricing and job-level profit information in the same operating system.</p></article>
+      </div>
+    </section>
 
-    <div class="grid">
-      <div class="card"><h3>Office board</h3><p>Booking, dispatch, and the day at a glance. No QuickBooks required.</p></div>
-      <div class="card"><h3>Technician phone</h3><p>Real line-item invoice, barcode part scan, Good/Better/Best quotes on the job.</p></div>
-      <div class="card"><h3>Profit ledger</h3><p>Labor hours, parts cost, and net job profit built in — not bolted on.</p></div>
-      <div class="card"><h3>Time off & returns</h3><p>Office-controlled time off, cover technicians, and return visits from the phone.</p></div>
-    </div>
+    <section class="section">
+      <h2>How it works</h2>
+      <p class="section-intro">A straightforward workflow for the office and the person doing the work.</p>
+      <div class="grid">
+        <article class="card step"><span class="num">1</span><div><h3>Customer books</h3><p>Customers can request service through your booking page. ZIP coverage and available appointment windows help route requests to the right service area.</p></div></article>
+        <article class="card step"><span class="num">2</span><div><h3>Office reviews and dispatches</h3><p>Your team confirms the request, assigns a technician and manages the schedule, dispatch queue and daily board.</p></div></article>
+        <article class="card step"><span class="num">3</span><div><h3>Technician works from a phone</h3><p>The technician sees assigned jobs, customer contact details, address and job notes; updates status; records work; and adds photos or parts information.</p></div></article>
+        <article class="card step"><span class="num">4</span><div><h3>Close out and follow through</h3><p>Capture labor, materials, configured job questions and customer sign-off. The office can review the completed work and continue with billing.</p></div></article>
+      </div>
+    </section>
 
-    <h2>Pricing</h2>
-    <p class="lede">Office logins are free. Extra technicians after 20 are $19.99 each.</p>
-    <div class="prices">
-      <div class="price"><span>Solo</span><b>$99</b><span>/mo</span></div>
-      <div class="price pop"><span>Crew</span><b>$299.99</b><span>/mo · up to 5 techs</span></div>
-      <div class="price"><span>Pro</span><b>$499.99</b><span>/mo</span></div>
-      <div class="price"><span>Fleet</span><b>$749</b><span>/mo</span></div>
-    </div>
+    <section class="section">
+      <h2>One platform. Two connected workspaces.</h2>
+      <div class="grid">
+        <article class="card"><h3>For owners and office teams</h3><p>Dashboard, customer booking, dispatch desk, technician schedule board, customer records, service catalog, stock, estimates, invoices, agreements, payments, reports and job-profit visibility. Office and dispatcher logins are included.</p></article>
+        <article class="card"><h3>For technicians in the field</h3><p>Mobile Today and Schedule views, job details, call and text shortcuts, maps, status updates, work notes, camera uploads, barcode scanning, invoice closeout, signature capture and time-off requests.</p></article>
+      </div>
+      <p class="fine">The mobile technician portal works from a phone browser and can be added to the home screen. A separate native Expo mobile client is also maintained; availability through an app store depends on its release status. Core customer and job records remain in the Field Desk business account, not in a separate technician database.</p>
+    </section>
+
+    <section class="section" id="pricing">
+      <h2>Simple plans for different team sizes</h2>
+      <p class="section-intro">Every paid plan includes the core Field Desk feature set. Choose the number of technicians your operation needs. Office and dispatcher logins are included.</p>
+      <div class="prices">
+        <article class="price"><span>Solo</span><b>$99</b><small>per month · 1 technician<br>Monthly billing has a $199.99 setup fee. Annual Solo billing is $891/year and waives setup.</small><a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=solo">Choose Solo</a></article>
+        <article class="price pop"><span>Crew</span><b>$299.99</b><small>per month · up to 5 technicians<br>$2,699/year with annual billing.</small><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=crew">Choose Crew</a></article>
+        <article class="price"><span>Pro</span><b>$499.99</b><small>per month · up to 10 technicians<br>$4,499/year with annual billing.</small><a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=pro">Choose Pro</a></article>
+        <article class="price"><span>Fleet</span><b>$749</b><small>per month · up to 20 technicians<br>$6,740/year with annual billing.</small><a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/start?plan=fleet">Choose Fleet</a></article>
+      </div>
+      <p class="fine">Quarterly and annual billing options are available in checkout. Annual prices shown above are the current published plan totals. Additional technician seats are $19.99/month each. Taxes and any applicable usage-based messaging charges are not included. Confirm the final amount and billing term in Stripe before paying.</p>
+    </section>
+
+    <section class="section">
+      <h2>How Field Desk compares</h2>
+      <p class="section-intro">The right comparison is the cost of running a team, not just the lowest advertised solo price. Here is an illustrative 10-user comparison using published annual-billing list prices, before taxes and promotions.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Platform</th><th>Illustrative 10-user monthly equivalent</th><th>Pricing basis</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Field Desk Pro</strong></td><td><strong>$374.92</strong></td><td>$4,499 annual plan; up to 10 technicians, with office/dispatcher logins included.</td></tr>
+            <tr><td>Jobber Grow</td><td>About $410</td><td>$149/month annual-billing price with 1 user, plus 9 additional users at $29 each.</td></tr>
+            <tr><td>Housecall Pro Max</td><td>About $449</td><td>$299/month annual-billing price with 8 users, plus 2 additional users at $75 each.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine">Pricing checked December 31, 2026 against the vendors' published pricing pages. User/seat definitions, included features, promotions, add-ons and billing terms differ, so these are directional calculations, not a claim that the products are identical. Jobber and Housecall Pro can be less expensive for smaller teams or entry-level plans. <a href="https://www.getjobber.com/pricing/" target="_blank" rel="noopener">Jobber pricing</a> · <a href="https://www.housecallpro.com/pricing/" target="_blank" rel="noopener">Housecall Pro pricing</a>.</p>
+      <div class="grid">
+        <article class="card"><h3>Where Field Desk stands out</h3><p>Office and dispatcher access is included; core capabilities are not split into feature-gated tiers; and job-cost/profit visibility is built into the operating workflow.</p></article>
+        <article class="card"><h3>Why the price can work out lower</h3><p>For a 10-technician operation on annual billing, the published Field Desk Pro total is lower than the illustrative 10-user totals above. Compare your actual team size and required features before choosing.</p></article>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <h2>Quick answers</h2>
+      <details><summary>Do my technicians need a separate account or database?</summary><p>No. Technicians sign in to your business account. Their assigned jobs and updates connect to the same Field Desk records used by the office.</p></details>
+      <details><summary>Can technicians use their phones?</summary><p>Yes. The mobile technician portal provides assigned jobs, schedule, customer contact shortcuts, maps, notes, status updates, photos and field closeout tools. The portal can be added to a phone home screen.</p></details>
+      <details><summary>Does every plan include the same core features?</summary><p>Yes. The plans primarily scale by technician capacity. Office and dispatcher logins are included. Additional technician seats are billed separately.</p></details>
+      <details><summary>How do I pay and create my business account?</summary><p>Select a plan, enter your shop name and billing email on the Field Desk start page, choose a billing term, and continue to Stripe Checkout. Field Desk provisions the business after payment is confirmed.</p></details>
+      <details><summary>Where can I read the privacy policy?</summary><p><a href="/field-desk/privacy/">Read the Field Desk privacy policy</a> for details about business records, technician information, photos, notifications and billing data.</p></details>
+    </section>
+
+    <section class="section">
+      <h2>Ready to bring the whole job together?</h2>
+      <p class="lede">See the demo, choose the team size that fits, and complete checkout securely.</p>
+      <div class="actions"><a class="btn primary" href="https://field-desk-production-1b98ce81.up.railway.app/start">Choose your Field Desk plan</a><a class="btn ghost" href="https://field-desk-production-1b98ce81.up.railway.app/try">Open the demo</a></div>
+    </section>
 
     <footer>
-      <p>Field Desk by The Trendsetter Agency LLC · <a href="/">Home</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact">Contact</a></p>
-      <p style="margin-top:8px">Have the exact Microsoft Store listing URL? Send it and we’ll wire the primary button to the permanent product page.</p>
+      <p>Field Desk by The Trendsetter Agency LLC · <a href="/">Home</a> · <a href="/field-desk/privacy/">Field Desk Privacy</a> · <a href="/privacy.html">Company Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact">Contact</a></p>
+      <p>Questions? <a href="mailto:support@thetrendsetteragency.com">support@thetrendsetteragency.com</a></p>
     </footer>
   </div>
-<script src="https://polyvelt.autoapplyai.workers.dev/polyvelt.js" data-key="191a098526c7b8a4ed401148a24b9520eb51ee63938fe605" defer></script>
 </body>
 </html>
