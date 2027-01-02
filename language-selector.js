@@ -90,36 +90,56 @@
       if (!meta) throw new Error('Unsupported language');
       if (current !== code) { restore(); current = 'en'; }
       const pending = nodes().filter(n => translated.get(n) !== code);
-      const result = [];
-      for (let i = 0; i < pending.length; i += 40) {
-        const batch = pending.slice(i, i + 40);
-        const texts = batch.map(n => {
-          if (!originals.has(n)) originals.set(n, n.textContent);
-          return originals.get(n);
-        });
-        const response = await fetch(API + '/api/translate-batch', {
-          method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ texts, targetLang: code, sourceLang: 'en', siteKey: KEY }), signal
-        });
-        if (!response.ok) throw new Error('Translation unavailable');
-        const data = await response.json();
-        if (!Array.isArray(data.translations) || data.translations.length !== batch.length) throw new Error('Incomplete translation');
-        batch.forEach((n, j) => result.push([n, data.translations[j]]));
+      // Prioritize text in the viewport so visitors see a change immediately.
+      const inView = n => {
+        const r = n.parentElement?.getBoundingClientRect();
+        return !!r && r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight;
+      };
+      const visible = [], remaining = [];
+      for (const n of pending) (inView(n) ? visible : remaining).push(n);
+      const orderedNodes = visible.concat(remaining);
+      const batches = [];
+      for (let i = 0; i < orderedNodes.length; i += 8) batches.push(orderedNodes.slice(i, i + 8));
+      let next = 0, completed = 0, changed = 0, meaningful = 0;
+      async function translateNext() {
+        while (next < batches.length && !signal.aborted) {
+          const batch = batches[next++];
+          const texts = batch.map(n => {
+            if (!originals.has(n)) originals.set(n, n.textContent);
+            return originals.get(n);
+          });
+          const response = await fetch(API + '/api/translate-batch', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ texts, targetLang: code, sourceLang: 'en', siteKey: KEY }), signal
+          });
+          if (!response.ok) throw new Error('Translation unavailable');
+          const data = await response.json();
+          if (!Array.isArray(data.translations) || data.translations.length !== batch.length) throw new Error('Incomplete translation');
+          if (signal.aborted) return;
+          batch.forEach((n, j) => {
+            const value = data.translations[j], original = originals.get(n);
+            if (typeof value !== 'string') throw new Error('Incomplete translation');
+            if (original.trim().length > 10) {
+              meaningful++;
+              if (value !== original) changed++;
+            }
+            n.textContent = value;
+            translated.set(n, code);
+          });
+          completed += batch.length;
+          status.textContent = 'Changing language… ' + Math.round(completed / orderedNodes.length * 100) + '%';
+        }
       }
+      await Promise.all(Array.from({ length: Math.min(4, batches.length) }, translateNext));
       if (signal.aborted) return;
-      const meaningful = result.filter(([n]) => (originals.get(n) || '').trim().length > 10);
-      if (meaningful.length && meaningful.every(([n, value]) => value === originals.get(n))) {
-        throw new Error('Translation returned unchanged text');
-      }
-      for (const [n, value] of result) {
-        if (typeof value === 'string') { n.textContent = value; translated.set(n, code); }
-      }
+      if (meaningful && !changed) throw new Error('Translation returned unchanged text');
       current = code; select.value = code; save(code);
       document.documentElement.lang = code;
       document.documentElement.dir = meta.rtl ? 'rtl' : 'ltr';
       status.textContent = automatic ? '' : 'Language changed.';
     } catch (err) {
       if (signal.aborted) return;
+      controller.abort(); restore(); current = 'en'; busy(false);
       status.textContent = 'Translation is temporarily unavailable. Please try again.';
       select.value = current;
       if (current === 'en') save('en');
