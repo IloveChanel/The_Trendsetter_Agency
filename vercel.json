@@ -1,6 +1,27 @@
 {
   "cleanUrls": true,
-  "redirects": [],
+  "redirects": [
+    {
+      "source": "/apps/sewsnap",
+      "destination": "/apps/sewfit",
+      "permanent": true
+    },
+    {
+      "source": "/apps/sewsnap/",
+      "destination": "/apps/sewfit",
+      "permanent": true
+    },
+    {
+      "source": "/apps/sewsnap/privacy",
+      "destination": "/apps/sewfit/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/apps/sewsnap/privacy/",
+      "destination": "/apps/sewfit/privacy",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/polyvelt/checkout",
