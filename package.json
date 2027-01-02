@@ -1,23 +1,24 @@
 {
-    "volta":  {
-                  "node":  "24.x"
-              },
-    "version":  "1.0.0",
-    "dependencies":  {
-                         "serve":  "^14.2.6"
-                     },
-    "name":  "the-trendsetter-agency",
-    "scripts":  {
-                    "vercel:preview":  "vercel deploy",
-                    "vercel:prod":  "vercel deploy --prod",
-                    "build":  "echo \"No build step for static site\"",
-                    "start":  "serve -s . -l 3001"
-                },
-    "private":  true,
-    "engines":  {
-                    "node":  "24.x"
-                },
-    "devDependencies":  {
-                            "vercel":  "^50.41.0"
-                        }
+  "volta": {
+    "node": "24.x"
+  },
+  "version": "1.0.0",
+  "dependencies": {
+    "serve": "^14.2.6"
+  },
+  "name": "the-trendsetter-agency",
+  "scripts": {
+    "vercel:preview": "vercel deploy",
+    "vercel:prod": "vercel deploy --prod",
+    "build": "node scripts/seo-build.mjs && node scripts/seo-enhance.mjs",
+    "start": "serve -s . -l 3001",
+    "seo:report": "node scripts/seo-monitor.mjs report"
+  },
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "vercel": "^50.41.0"
+  }
 }

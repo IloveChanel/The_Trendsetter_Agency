@@ -1,0 +1,38 @@
+name: SEO monitoring
+on:
+  deployment_status:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Report on search data or submit the public sitemap to IndexNow'
+        required: true
+        default: report
+        type: choice
+        options:
+          - report
+          - indexnow
+permissions:
+  contents: read
+jobs:
+  monitor:
+    if: ${{ github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Run SEO monitoring
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_PROPERTY: ${{ vars.GSC_PROPERTY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          MODE: ${{ github.event_name == 'deployment_status' && 'indexnow' || inputs.mode || 'report' }}
+        run: |
+          if [ "$MODE" = "indexnow" ] && [ -z "$INDEXNOW_KEY" ]; then
+            echo "IndexNow is not configured; skipping."
+          else
+            node scripts/seo-monitor.mjs "$MODE"
+          fi

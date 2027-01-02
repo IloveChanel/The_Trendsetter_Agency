@@ -1,0 +1,253 @@
+# The Trendsetter Agency
+
+> B2B software foundry and product studio building proprietary platforms, apps, AI agents and browser extensions.
+
+## Product catalog
+
+### Field Desk
+
+URL: https://www.thetrendsetteragency.com/field-desk/
+
+Title: Field Desk | Field Service Software for HVAC, Plumbing & Electrical Teams
+
+Run bookings, dispatch, technician work, invoices and job profitability in one field-service platform. Field Desk by The Trendsetter Agency.
+
+### PolyVelt
+
+URL: https://www.thetrendsetteragency.com/polyvelt/
+
+Title: PolyVelt | Website Translation Software for 124 Languages | The Trendsetter Agency
+
+Translate every page of a website across 124 languages. Give customers a way to read every page in their preferred language.
+
+### Site Tester
+
+URL: https://www.thetrendsetteragency.com/site-testing/
+
+Title: Site Tester | Automated Software & Website Testing | The Trendsetter Agency
+
+Automate software and website testing, check forms and workflows, capture evidence and generate reports. Automate repetitive checks and review evidence in a test report.
+
+### Verifyly
+
+URL: https://www.thetrendsetteragency.com/apps/verifyly/
+
+Title: Scam Text, Link, and QR Checker | Verifyly
+
+Check a text, link, email, QR code, or delivery notice before you tap. Verifyly shows the evidence. No trust score. Free to try.
+
+### ShipDesk
+
+URL: https://www.thetrendsetteragency.com/shipdesk/
+
+Title: App Store Connect Setup Help | ShipDesk
+
+Stuck in App Store Connect or Google Play? ShipDesk shows one fix at a time and says if the problem is your code or the store. Windows. $39 a year.
+
+### Health Logic
+
+URL: https://www.thetrendsetteragency.com/healthlogic/
+
+Title: HealthLogic | Smarter Shopping & Digital Health Platform
+
+Scan products, interpret ingredients, and make informed choices with HealthLogic, the definitive data-driven health application engineered by The Trendsetter Agency.
+
+### Field Desk Technician
+
+URL: https://www.thetrendsetteragency.com/field-desk-technician/
+
+Title: Field Desk Technician | Mobile Technician Job Management | The Trendsetter Agency
+
+Field Desk Technician gives field service teams mobile access to assigned jobs, schedules and job updates.
+
+### VerbaVelt
+
+URL: https://www.thetrendsetteragency.com/verbavelt/
+
+Title: VerbaVelt | Voice & Text Translation App | The Trendsetter Agency
+
+Meet VerbaVelt, a mobile translation app for spoken and typed conversations across 124 languages. Explore the interface, features and subscription details.
+
+### AUREA
+
+URL: https://www.thetrendsetteragency.com/aurea/
+
+Title: AUREA — Numerology, BaZi & Precision Life Timing Analytics
+
+Life Path, Chinese Four Pillars, planetary hours, and name numerology for real planning. AUREA is $19.98 a month for one person, not a $149 static reading.
+
+### Holdem Pro Trainer
+
+URL: https://www.thetrendsetteragency.com/holdem-pro-trainer/
+
+Title: Holdem Pro Trainer | Texas Hold’em Poker Training Software | The Trendsetter Agency
+
+Practice Texas Hold’em offline with a visual table, mistake replay and a local leak vault. Explore monthly and yearly subscriptions.
+
+### SewFit
+
+URL: https://www.thetrendsetteragency.com/products/sewfit/
+
+Title: SewFit | Custom Sewing Pattern Mobile App | The Trendsetter Agency
+
+Draft a sewing pattern on your phone from the fit you enter. Create a sewing pattern based on your own measurements.
+
+### OwnHub
+
+URL: https://www.thetrendsetteragency.com/apps/ownhub/
+
+Title: OwnHub | Mobile Barcode Inventory Management | The Trendsetter Agency
+
+OwnHub is a barcode inventory helper in the final stages of development. Scan a code, set the count, and save the list to your own Google Drive or iCloud.
+
+### ChefMaster
+
+URL: https://www.thetrendsetteragency.com/apps/chefmaster/
+
+Title: ChefMaster | Cook with what you already have | The Trendsetter Agency
+
+ChefMaster photographs your fridge, pantry, and spices and writes a recipe from the AI account you connect. Privacy policy, terms, and support for the App Store and Google Play.
+
+### AutoApply AI
+
+URL: https://www.thetrendsetteragency.com/apps/autoapply-ai/
+
+Title: AutoApply AI | Job application filler for Chrome | The Trendsetter Agency
+
+AutoApply AI helps Chrome users fill job applications with saved details, resumes and optional AI assistance for review.
+
+### LeadClip
+
+URL: https://www.thetrendsetteragency.com/leadclip/
+
+Title: LeadClip | One-click contact capture for Chrome
+
+LeadClip captures the contact details already visible on the page you choose. Verify emails, tag leads, and export clean CSV or JSON. Manifest V3. No background scraping.
+
+### Flow Pilot
+
+URL: https://www.thetrendsetteragency.com/extensions/flow-pilot/
+
+Title: Flow Pilot | AI Prompt Workflow Automation Extension | The Trendsetter Agency
+
+Save and run repeatable AI prompt workflows. Reuse AI prompts and workflows without rebuilding them each time.
+
+### CatalogCheck
+
+URL: https://www.thetrendsetteragency.com/extensions/catalogcheck/
+
+Title: CatalogCheck | Product Listing Audit Browser Extension | The Trendsetter Agency
+
+Score product listings and get fixes that raise sales. Find listing improvements before publishing product information.
+
+### ClauseVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/clausevelt/
+
+Title: ClauseVelt | Contract Clause Review Extension | The Trendsetter Agency
+
+Review contract clauses and flag risky terms before you sign. Flag contract language that needs a closer review.
+
+### ApproveFrame
+
+URL: https://www.thetrendsetteragency.com/extensions/approveframe/
+
+Title: ApproveFrame | Creative Review & Approval Extension | The Trendsetter Agency
+
+Review and approve web pages and creative work in one place. Keep creative feedback and approvals organized.
+
+### SkuVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/skuvelt/
+
+Title: SkuVelt | Product Catalog Pricing Audit Extension | The Trendsetter Agency
+
+Find pricing gaps and listing issues in product catalogs. Identify pricing gaps and catalog issues faster.
+
+### RuleGuard
+
+URL: https://www.thetrendsetteragency.com/extensions/ruleguard/
+
+Title: RuleGuard | Message Compliance & Spam Check Extension | The Trendsetter Agency
+
+Scan messages and drafts for compliance and spam risks. Check drafts for compliance and spam risks before sending.
+
+### AriaVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/ariavelt/
+
+Title: AriaVelt | Website Accessibility Audit Extension | The Trendsetter Agency
+
+Accessibility audits for agency websites and client work. Find accessibility issues that need attention.
+
+### PixelManifest
+
+URL: https://www.thetrendsetteragency.com/extensions/pixelmanifest/
+
+Title: PixelManifest | Tracking Pixel & Script Audit Extension | The Trendsetter Agency
+
+Audit pixels, tags, and scripts across client websites. See which tracking pixels and scripts are present on a page.
+
+### DomVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/domvelt/
+
+Title: DomVelt | Website Change Monitoring Extension | The Trendsetter Agency
+
+Monitor website changes and alert your team. Monitor website changes so your team can investigate them.
+
+### QaPlinth
+
+URL: https://www.thetrendsetteragency.com/extensions/qaplinth/
+
+Title: QaPlinth | Website QA & Regression Testing Extension | The Trendsetter Agency
+
+Catch broken links, form issues, and visual regressions. Catch broken links, form issues and visual regressions.
+
+### DomainGuard
+
+URL: https://www.thetrendsetteragency.com/extensions/domainguard/
+
+Title: DomainGuard | Email DNS, SPF, DKIM & DMARC Checker | The Trendsetter Agency
+
+Check DNS, SPF, DKIM, and DMARC before email fails. Check email-domain settings before delivery problems interrupt work.
+
+### GridVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/gridvelt/
+
+Title: GridVelt | Table & PDF Data Extraction Extension | The Trendsetter Agency
+
+Turn messy tables and PDFs into clean, usable data. Turn messy tables and PDFs into usable data.
+
+### JsonBolt
+
+URL: https://www.thetrendsetteragency.com/extensions/jsonbolt/
+
+Title: JsonBolt | Offline JSON Viewer & API Inspector Extension | The Trendsetter Agency
+
+Offline JSON viewer and API inspector. Inspect JSON and API responses in your browser.
+
+### StoreVelt
+
+URL: https://www.thetrendsetteragency.com/extensions/storevelt/
+
+Title: StoreVelt | App Store Listing Preparation Extension | The Trendsetter Agency
+
+Generate store listings from product details or a GitHub repository and fill store submission forms for review. Prepare store listings and fill submission for
+
+### Custom AI Agents
+
+URL: https://www.thetrendsetteragency.com/custom-ai-agents/
+
+Title: Agents | Custom Business AI Agents | The Trendsetter Agency
+
+Custom AI agents built to automate repetitive business tasks, organize information, and help you save time. Book a consultation with The Trendsetter Agency.
+
+### Mobile App Development
+
+URL: https://www.thetrendsetteragency.com/mobile-app-development/
+
+Title: Custom Mobile App Development | The Trendsetter Agency
+
+Michelle Vance and The Trendsetter Agency build custom mobile apps, AI products, platforms, and digital tools from idea through deployment.

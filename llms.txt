@@ -1,0 +1,41 @@
+# The Trendsetter Agency
+
+> B2B software foundry and product studio building proprietary platforms, apps, AI agents and browser extensions.
+
+## Product catalog
+
+- [Field Desk](https://www.thetrendsetteragency.com/field-desk/): Run bookings, dispatch, technician work, invoices and job profitability in one field-service platform. Field Desk by The Trendsetter Agency.
+- [PolyVelt](https://www.thetrendsetteragency.com/polyvelt/): Translate every page of a website across 124 languages. Give customers a way to read every page in their preferred language.
+- [Site Tester](https://www.thetrendsetteragency.com/site-testing/): Automate software and website testing, check forms and workflows, capture evidence and generate reports. Automate repetitive checks and review evidence in a test report.
+- [Verifyly](https://www.thetrendsetteragency.com/apps/verifyly/): Check a text, link, email, QR code, or delivery notice before you tap. Verifyly shows the evidence. No trust score. Free to try.
+- [ShipDesk](https://www.thetrendsetteragency.com/shipdesk/): Stuck in App Store Connect or Google Play? ShipDesk shows one fix at a time and says if the problem is your code or the store. Windows. $39 a year.
+- [Health Logic](https://www.thetrendsetteragency.com/healthlogic/): Scan products, interpret ingredients, and make informed choices with HealthLogic, the definitive data-driven health application engineered by The Trendsetter Agency.
+- [Field Desk Technician](https://www.thetrendsetteragency.com/field-desk-technician/): Field Desk Technician gives field service teams mobile access to assigned jobs, schedules and job updates.
+- [VerbaVelt](https://www.thetrendsetteragency.com/verbavelt/): Meet VerbaVelt, a mobile translation app for spoken and typed conversations across 124 languages. Explore the interface, features and subscription details.
+- [AUREA](https://www.thetrendsetteragency.com/aurea/): Life Path, Chinese Four Pillars, planetary hours, and name numerology for real planning. AUREA is $19.98 a month for one person, not a $149 static reading.
+- [Holdem Pro Trainer](https://www.thetrendsetteragency.com/holdem-pro-trainer/): Practice Texas Hold’em offline with a visual table, mistake replay and a local leak vault. Explore monthly and yearly subscriptions.
+- [SewFit](https://www.thetrendsetteragency.com/products/sewfit/): Draft a sewing pattern on your phone from the fit you enter. Create a sewing pattern based on your own measurements.
+- [OwnHub](https://www.thetrendsetteragency.com/apps/ownhub/): OwnHub is a barcode inventory helper in the final stages of development. Scan a code, set the count, and save the list to your own Google Drive or iCloud.
+- [ChefMaster](https://www.thetrendsetteragency.com/apps/chefmaster/): ChefMaster photographs your fridge, pantry, and spices and writes a recipe from the AI account you connect. Privacy policy, terms, and support for the App Store and Google Play.
+- [AutoApply AI](https://www.thetrendsetteragency.com/apps/autoapply-ai/): AutoApply AI helps Chrome users fill job applications with saved details, resumes and optional AI assistance for review.
+- [LeadClip](https://www.thetrendsetteragency.com/leadclip/): LeadClip captures the contact details already visible on the page you choose. Verify emails, tag leads, and export clean CSV or JSON. Manifest V3. No background scraping.
+- [Flow Pilot](https://www.thetrendsetteragency.com/extensions/flow-pilot/): Save and run repeatable AI prompt workflows. Reuse AI prompts and workflows without rebuilding them each time.
+- [CatalogCheck](https://www.thetrendsetteragency.com/extensions/catalogcheck/): Score product listings and get fixes that raise sales. Find listing improvements before publishing product information.
+- [ClauseVelt](https://www.thetrendsetteragency.com/extensions/clausevelt/): Review contract clauses and flag risky terms before you sign. Flag contract language that needs a closer review.
+- [ApproveFrame](https://www.thetrendsetteragency.com/extensions/approveframe/): Review and approve web pages and creative work in one place. Keep creative feedback and approvals organized.
+- [SkuVelt](https://www.thetrendsetteragency.com/extensions/skuvelt/): Find pricing gaps and listing issues in product catalogs. Identify pricing gaps and catalog issues faster.
+- [RuleGuard](https://www.thetrendsetteragency.com/extensions/ruleguard/): Scan messages and drafts for compliance and spam risks. Check drafts for compliance and spam risks before sending.
+- [AriaVelt](https://www.thetrendsetteragency.com/extensions/ariavelt/): Accessibility audits for agency websites and client work. Find accessibility issues that need attention.
+- [PixelManifest](https://www.thetrendsetteragency.com/extensions/pixelmanifest/): Audit pixels, tags, and scripts across client websites. See which tracking pixels and scripts are present on a page.
+- [DomVelt](https://www.thetrendsetteragency.com/extensions/domvelt/): Monitor website changes and alert your team. Monitor website changes so your team can investigate them.
+- [QaPlinth](https://www.thetrendsetteragency.com/extensions/qaplinth/): Catch broken links, form issues, and visual regressions. Catch broken links, form issues and visual regressions.
+- [DomainGuard](https://www.thetrendsetteragency.com/extensions/domainguard/): Check DNS, SPF, DKIM, and DMARC before email fails. Check email-domain settings before delivery problems interrupt work.
+- [GridVelt](https://www.thetrendsetteragency.com/extensions/gridvelt/): Turn messy tables and PDFs into clean, usable data. Turn messy tables and PDFs into usable data.
+- [JsonBolt](https://www.thetrendsetteragency.com/extensions/jsonbolt/): Offline JSON viewer and API inspector. Inspect JSON and API responses in your browser.
+- [StoreVelt](https://www.thetrendsetteragency.com/extensions/storevelt/): Generate store listings from product details or a GitHub repository and fill store submission forms for review. Prepare store listings and fill submission for
+- [Custom AI Agents](https://www.thetrendsetteragency.com/custom-ai-agents/): Custom AI agents built to automate repetitive business tasks, organize information, and help you save time. Book a consultation with The Trendsetter Agency.
+- [Mobile App Development](https://www.thetrendsetteragency.com/mobile-app-development/): Michelle Vance and The Trendsetter Agency build custom mobile apps, AI products, platforms, and digital tools from idea through deployment.
+
+## Contact
+
+- [Contact](https://www.thetrendsetteragency.com/contact/)
