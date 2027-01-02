@@ -31,6 +31,9 @@ jobs:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           MODE: ${{ github.event_name == 'deployment_status' && 'indexnow' || inputs.mode || 'report' }}
         run: |
+          if [ "$MODE" = "indexnow" ] && [ -z "$INDEXNOW_KEY" ] && [ -f .github/indexnow-key ]; then
+            export INDEXNOW_KEY="$(cat .github/indexnow-key)"
+          fi
           if [ "$MODE" = "indexnow" ] && [ -z "$INDEXNOW_KEY" ]; then
             echo "IndexNow is not configured; skipping."
           else
